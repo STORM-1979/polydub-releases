@@ -2,23 +2,23 @@
   "schema": 1,
   "product": "PaliyTech Dubbing",
   "win": {
-    "version": "1.0.9",
-    "date": "2026-11-28",
-    "file": "PaliyTechDubbing-v1.0.9-win64.zip",
+    "version": "1.0.10",
+    "date": "2026-11-29",
+    "file": "PaliyTechDubbing-v1.0.10-win64.zip",
     "size_mb": 2664,
     "notes": {
-      "ru": "• «Перезапустить сейчас» после смены темы снова открывает программу заново.\n• Клавиша Tab ходит только по видимым кнопкам; пробел и Enter нажимают плитки.\n• Окно о новой версии появляется при первом же запуске после её выхода.\n• Числа в речи больше не пропадают из озвучки; исправлены мелочи в глоссарии, очереди, истории и офлайн-пакетах.",
-      "uk": "• «Перезапустити зараз» після зміни теми знову відкриває програму заново.\n• Клавіша Tab ходить лише по видимих кнопках; пробіл і Enter натискають плитки.\n• Вікно про нову версію з'являється під час першого ж запуску після її виходу.\n• Числа в мовленні більше не зникають з озвучення; виправлено дрібниці в глосарії, черзі, історії та офлайн-пакетах.",
-      "en": "• “Restart now” after changing the theme reopens the program again.\n• The Tab key now moves only through visible buttons; Space and Enter press tiles.\n• The new-version window appears on the very first launch after a release.\n• Numbers in speech no longer go missing from the dub; small fixes in the glossary, queue, history and offline packs.",
-      "de": "• „Jetzt neu starten“ nach einem Themenwechsel öffnet das Programm wieder neu.\n• Die Tab-Taste springt nur noch zwischen sichtbaren Schaltflächen; Leertaste und Enter drücken Kacheln.\n• Das Fenster zur neuen Version erscheint schon beim ersten Start nach ihrem Erscheinen.\n• Zahlen in der Sprache gehen in der Vertonung nicht mehr verloren; kleine Korrekturen in Glossar, Warteschlange, Verlauf und Offline-Paketen.",
-      "fr": "• « Redémarrer » après un changement de thème rouvre de nouveau le programme.\n• La touche Tab ne parcourt plus que les boutons visibles ; Espace et Entrée activent les tuiles.\n• La fenêtre de nouvelle version apparaît dès le premier lancement après sa sortie.\n• Les nombres prononcés ne disparaissent plus du doublage ; petites corrections dans le glossaire, la file, l'historique et les packs hors ligne.",
-      "es": "• «Reiniciar ahora» tras cambiar el tema vuelve a abrir el programa.\n• La tecla Tab recorre solo los botones visibles; Espacio y Enter pulsan los mosaicos.\n• La ventana de nueva versión aparece en el primer inicio tras su publicación.\n• Los números hablados ya no desaparecen del doblaje; pequeñas correcciones en el glosario, la cola, el historial y los paquetes sin conexión.",
-      "it": "• «Riavvia ora» dopo il cambio di tema riapre di nuovo il programma.\n• Il tasto Tab passa solo tra i pulsanti visibili; Spazio e Invio premono i riquadri.\n• La finestra della nuova versione compare già al primo avvio dopo l'uscita.\n• I numeri parlati non spariscono più dal doppiaggio; piccole correzioni a glossario, coda, cronologia e pacchetti offline.",
-      "pt": "• «Reiniciar agora» depois de mudar o tema volta a abrir o programa.\n• A tecla Tab percorre apenas os botões visíveis; Espaço e Enter acionam os blocos.\n• A janela de nova versão aparece logo no primeiro arranque após o lançamento.\n• Os números falados já não desaparecem da dobragem; pequenas correções no glossário, fila, histórico e pacotes offline.",
-      "pl": "• „Uruchom ponownie” po zmianie motywu znów otwiera program na nowo.\n• Klawisz Tab przechodzi tylko po widocznych przyciskach; spacja i Enter naciskają kafelki.\n• Okno o nowej wersji pojawia się już przy pierwszym uruchomieniu po jej wydaniu.\n• Liczby w mowie nie znikają już z dubbingu; drobne poprawki w glosariuszu, kolejce, historii i pakietach offline."
+      "ru": "• Названия брендов в английской речи (например, Drunk Elephant или Five Guys) больше не переводятся дословно, даже если распознались строчными буквами.\n• «Проверить обновления»: когда всё актуально, программа называет и свою версию.\n• Пункт «О программе» в «Справке» теперь заметно подсвечивается рамкой.",
+      "uk": "• Назви брендів в англійському мовленні (наприклад, Drunk Elephant або Five Guys) більше не перекладаються дослівно, навіть якщо розпізналися малими літерами.\n• «Перевірити оновлення»: коли все актуально, програма називає і свою версію.\n• Пункт «Про програму» в «Довідці» тепер помітно підсвічується рамкою.",
+      "en": "• Brand names in English speech (for example, Drunk Elephant or Five Guys) are no longer translated word for word, even when they are recognized in lowercase.\n• “Check for updates”: when everything is up to date, the program also shows its version.\n• “About” in Help is now clearly highlighted with a frame.",
+      "de": "• Markennamen in englischer Sprache (zum Beispiel Drunk Elephant oder Five Guys) werden nicht mehr wörtlich übersetzt, auch wenn sie kleingeschrieben erkannt wurden.\n• „Nach Updates suchen“: Ist alles aktuell, nennt das Programm auch seine Version.\n• „Über das Programm“ in der „Hilfe“ wird jetzt deutlich mit einem Rahmen hervorgehoben.",
+      "fr": "• Les noms de marques dans la parole anglaise (par exemple Drunk Elephant ou Five Guys) ne sont plus traduits mot à mot, même lorsqu'ils sont reconnus en minuscules.\n• « Vérifier les mises à jour » : quand tout est à jour, le programme indique aussi sa version.\n• « À propos » dans l'« Aide » est désormais bien mis en évidence par un cadre.",
+      "es": "• Los nombres de marcas en el habla inglesa (por ejemplo, Drunk Elephant o Five Guys) ya no se traducen palabra por palabra, aunque se reconozcan en minúsculas.\n• «Buscar actualizaciones»: cuando todo está al día, el programa también indica su versión.\n• «Acerca de» en «Ayuda» ahora se resalta claramente con un marco.",
+      "it": "• I nomi dei marchi nel parlato inglese (ad esempio Drunk Elephant o Five Guys) non vengono più tradotti alla lettera, anche quando sono riconosciuti in minuscolo.\n• «Cerca aggiornamenti»: quando è tutto aggiornato, il programma indica anche la propria versione.\n• «Informazioni» in «Aiuto» ora viene evidenziato chiaramente con una cornice.",
+      "pt": "• Os nomes de marcas na fala em inglês (por exemplo, Drunk Elephant ou Five Guys) já não são traduzidos à letra, mesmo quando são reconhecidos em minúsculas.\n• «Verificar atualizações»: quando está tudo atualizado, o programa indica também a sua versão.\n• «Sobre» na «Ajuda» passa a ser destacado com uma moldura bem visível.",
+      "pl": "• Nazwy marek w mowie angielskiej (na przykład Drunk Elephant czy Five Guys) nie są już tłumaczone dosłownie, nawet gdy zostały rozpoznane małymi literami.\n• „Sprawdź aktualizacje”: gdy wszystko jest aktualne, program podaje też swoją wersję.\n• „O programie” w „Pomocy” jest teraz wyraźnie wyróżnione ramką."
     },
-    "sha256": "02440653985c73adf6472c1fbc8f842e55399257c48246fe2c38aa883957ba76",
-    "bytes": 2793775944,
+    "sha256": "4a6e3fe1787b567c6cfa6345b2dbeb1aa5cd7ea8c8e43c6fa1b2bb78b58bdfdc",
+    "bytes": 2793787281,
     "unpacked_mb": 4187
   },
   "mac": {
