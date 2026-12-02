@@ -2,23 +2,23 @@
   "schema": 1,
   "product": "PaliyTech Dubbing",
   "win": {
-    "version": "1.0.10",
-    "date": "2026-11-29",
-    "file": "PaliyTechDubbing-v1.0.10-win64.zip",
+    "version": "1.0.11",
+    "date": "2026-12-02",
+    "file": "PaliyTechDubbing-v1.0.11-win64.zip",
     "size_mb": 2664,
     "notes": {
-      "ru": "• Названия брендов в английской речи (например, Drunk Elephant или Five Guys) больше не переводятся дословно, даже если распознались строчными буквами.\n• «Проверить обновления»: когда всё актуально, программа называет и свою версию.\n• Пункт «О программе» в «Справке» теперь заметно подсвечивается рамкой.",
-      "uk": "• Назви брендів в англійському мовленні (наприклад, Drunk Elephant або Five Guys) більше не перекладаються дослівно, навіть якщо розпізналися малими літерами.\n• «Перевірити оновлення»: коли все актуально, програма називає і свою версію.\n• Пункт «Про програму» в «Довідці» тепер помітно підсвічується рамкою.",
-      "en": "• Brand names in English speech (for example, Drunk Elephant or Five Guys) are no longer translated word for word, even when they are recognized in lowercase.\n• “Check for updates”: when everything is up to date, the program also shows its version.\n• “About” in Help is now clearly highlighted with a frame.",
-      "de": "• Markennamen in englischer Sprache (zum Beispiel Drunk Elephant oder Five Guys) werden nicht mehr wörtlich übersetzt, auch wenn sie kleingeschrieben erkannt wurden.\n• „Nach Updates suchen“: Ist alles aktuell, nennt das Programm auch seine Version.\n• „Über das Programm“ in der „Hilfe“ wird jetzt deutlich mit einem Rahmen hervorgehoben.",
-      "fr": "• Les noms de marques dans la parole anglaise (par exemple Drunk Elephant ou Five Guys) ne sont plus traduits mot à mot, même lorsqu'ils sont reconnus en minuscules.\n• « Vérifier les mises à jour » : quand tout est à jour, le programme indique aussi sa version.\n• « À propos » dans l'« Aide » est désormais bien mis en évidence par un cadre.",
-      "es": "• Los nombres de marcas en el habla inglesa (por ejemplo, Drunk Elephant o Five Guys) ya no se traducen palabra por palabra, aunque se reconozcan en minúsculas.\n• «Buscar actualizaciones»: cuando todo está al día, el programa también indica su versión.\n• «Acerca de» en «Ayuda» ahora se resalta claramente con un marco.",
-      "it": "• I nomi dei marchi nel parlato inglese (ad esempio Drunk Elephant o Five Guys) non vengono più tradotti alla lettera, anche quando sono riconosciuti in minuscolo.\n• «Cerca aggiornamenti»: quando è tutto aggiornato, il programma indica anche la propria versione.\n• «Informazioni» in «Aiuto» ora viene evidenziato chiaramente con una cornice.",
-      "pt": "• Os nomes de marcas na fala em inglês (por exemplo, Drunk Elephant ou Five Guys) já não são traduzidos à letra, mesmo quando são reconhecidos em minúsculas.\n• «Verificar atualizações»: quando está tudo atualizado, o programa indica também a sua versão.\n• «Sobre» na «Ajuda» passa a ser destacado com uma moldura bem visível.",
-      "pl": "• Nazwy marek w mowie angielskiej (na przykład Drunk Elephant czy Five Guys) nie są już tłumaczone dosłownie, nawet gdy zostały rozpoznane małymi literami.\n• „Sprawdź aktualizacje”: gdy wszystko jest aktualne, program podaje też swoją wersję.\n• „O programie” w „Pomocy” jest teraz wyraźnie wyróżnione ramką."
+      "ru": "• После обновления кнопкой старая копия программы больше не остаётся на диске, даже если сразу закрыть программу.\n• Значки в этапах работы, метках и поле поиска больше не прижаты вплотную к тексту.",
+      "uk": "• Після оновлення кнопкою стара копія програми більше не залишається на диску, навіть якщо одразу закрити програму.\n• Значки в етапах роботи, мітках і полі пошуку більше не притиснуті впритул до тексту.",
+      "en": "• After updating with the button, the old copy of the program no longer stays on the disk, even if you close the program right away.\n• Icons in the work stages, tags and the search field no longer sit right against the text.",
+      "de": "• Nach dem Update per Knopfdruck bleibt die alte Kopie des Programms nicht mehr auf der Festplatte, auch wenn Sie das Programm sofort schließen.\n• Symbole in den Arbeitsschritten, Markierungen und im Suchfeld kleben nicht mehr direkt am Text.",
+      "fr": "• Après une mise à jour par le bouton, l'ancienne copie du programme ne reste plus sur le disque, même si vous fermez le programme aussitôt.\n• Les icônes des étapes, des étiquettes et du champ de recherche ne sont plus collées au texte.",
+      "es": "• Tras actualizar con el botón, la copia antigua del programa ya no se queda en el disco, aunque cierre el programa enseguida.\n• Los iconos de las etapas, las etiquetas y el campo de búsqueda ya no quedan pegados al texto.",
+      "it": "• Dopo l'aggiornamento con il pulsante, la vecchia copia del programma non resta più sul disco, anche se il programma viene chiuso subito.\n• Le icone delle fasi di lavoro, delle etichette e del campo di ricerca non sono più attaccate al testo.",
+      "pt": "• Depois de atualizar com o botão, a cópia antiga do programa já não fica no disco, mesmo que feche o programa logo a seguir.\n• Os ícones das etapas, das etiquetas e do campo de pesquisa já não ficam colados ao texto.",
+      "pl": "• Po aktualizacji przyciskiem stara kopia programu nie zostaje już na dysku, nawet jeśli od razu zamkniesz program.\n• Ikony w etapach pracy, etykietach i polu wyszukiwania nie przylegają już do tekstu."
     },
-    "sha256": "4a6e3fe1787b567c6cfa6345b2dbeb1aa5cd7ea8c8e43c6fa1b2bb78b58bdfdc",
-    "bytes": 2793787281,
+    "sha256": "3f6f9da902c57eb52b45b9391316a44325a56484ab0c8181a902d3733618edf8",
+    "bytes": 2793790457,
     "unpacked_mb": 4187
   },
   "mac": {
