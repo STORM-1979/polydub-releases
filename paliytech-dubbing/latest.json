@@ -22,23 +22,23 @@
     "unpacked_mb": 4187
   },
   "mac": {
-    "version": "1.0.10",
-    "date": "2026-11-29",
-    "file": "PaliyTech-Dubbing-1.0.10-mac-x86_64.dmg",
+    "version": "1.0.11",
+    "date": "2026-12-02",
+    "file": "PaliyTech-Dubbing-1.0.11-mac-x86_64.dmg",
     "size_mb": 1543,
     "notes": {
-      "ru": "• Названия брендов в английской речи (например, Drunk Elephant или Five Guys) больше не переводятся дословно, даже если распознались строчными буквами.\n• «Проверить обновления»: когда всё актуально, программа называет и свою версию.\n• Пункт «О программе» в «Справке» теперь заметно подсвечивается рамкой.",
-      "uk": "• Назви брендів в англійському мовленні (наприклад, Drunk Elephant або Five Guys) більше не перекладаються дослівно, навіть якщо розпізналися малими літерами.\n• «Перевірити оновлення»: коли все актуально, програма називає і свою версію.\n• Пункт «Про програму» в «Довідці» тепер помітно підсвічується рамкою.",
-      "en": "• Brand names in English speech (for example, Drunk Elephant or Five Guys) are no longer translated word for word, even when they are recognized in lowercase.\n• “Check for updates”: when everything is up to date, the program also shows its version.\n• “About” in Help is now clearly highlighted with a frame.",
-      "de": "• Markennamen in englischer Sprache (zum Beispiel Drunk Elephant oder Five Guys) werden nicht mehr wörtlich übersetzt, auch wenn sie kleingeschrieben erkannt wurden.\n• „Nach Updates suchen“: Ist alles aktuell, nennt das Programm auch seine Version.\n• „Über das Programm“ in der „Hilfe“ wird jetzt deutlich mit einem Rahmen hervorgehoben.",
-      "fr": "• Les noms de marques dans la parole anglaise (par exemple Drunk Elephant ou Five Guys) ne sont plus traduits mot à mot, même lorsqu'ils sont reconnus en minuscules.\n• « Vérifier les mises à jour » : quand tout est à jour, le programme indique aussi sa version.\n• « À propos » dans l'« Aide » est désormais bien mis en évidence par un cadre.",
-      "es": "• Los nombres de marcas en el habla inglesa (por ejemplo, Drunk Elephant o Five Guys) ya no se traducen palabra por palabra, aunque se reconozcan en minúsculas.\n• «Buscar actualizaciones»: cuando todo está al día, el programa también indica su versión.\n• «Acerca de» en «Ayuda» ahora se resalta claramente con un marco.",
-      "it": "• I nomi dei marchi nel parlato inglese (ad esempio Drunk Elephant o Five Guys) non vengono più tradotti alla lettera, anche quando sono riconosciuti in minuscolo.\n• «Cerca aggiornamenti»: quando è tutto aggiornato, il programma indica anche la propria versione.\n• «Informazioni» in «Aiuto» ora viene evidenziato chiaramente con una cornice.",
-      "pt": "• Os nomes de marcas na fala em inglês (por exemplo, Drunk Elephant ou Five Guys) já não são traduzidos à letra, mesmo quando são reconhecidos em minúsculas.\n• «Verificar atualizações»: quando está tudo atualizado, o programa indica também a sua versão.\n• «Sobre» na «Ajuda» passa a ser destacado com uma moldura bem visível.",
-      "pl": "• Nazwy marek w mowie angielskiej (na przykład Drunk Elephant czy Five Guys) nie są już tłumaczone dosłownie, nawet gdy zostały rozpoznane małymi literami.\n• „Sprawdź aktualizacje”: gdy wszystko jest aktualne, program podaje też swoją wersję.\n• „O programie” w „Pomocy” jest teraz wyraźnie wyróżnione ramką."
+      "ru": "• Код покупки в окне активации теперь вставляется сочетанием Cmd+V и при русской или украинской раскладке клавиатуры.\n• Из меню программы убраны служебные пункты, которые не относились к ней.\n• Аккуратнее отступы между значками и текстом в этапах, метках и поле поиска.",
+      "uk": "• Код покупки у вікні активації тепер вставляється поєднанням Cmd+V і за російської чи української розкладки клавіатури.\n• З меню програми прибрано службові пункти, які не стосувалися її.\n• Акуратніші відступи між значками й текстом в етапах, мітках і полі пошуку.",
+      "en": "• The purchase code can now be pasted into the activation window with Cmd+V even when a Russian or Ukrainian keyboard layout is active.\n• Service items that had nothing to do with the program were removed from its menu.\n• Neater spacing between icons and text in stages, tags and the search field.",
+      "de": "• Der Kaufcode lässt sich im Aktivierungsfenster jetzt auch bei russischer oder ukrainischer Tastaturbelegung mit Cmd+V einfügen.\n• Aus dem Programmmenü wurden Servicepunkte entfernt, die nichts mit dem Programm zu tun hatten.\n• Sauberere Abstände zwischen Symbolen und Text in Schritten, Markierungen und im Suchfeld.",
+      "fr": "• Le code d'achat se colle désormais dans la fenêtre d'activation avec Cmd+V, même avec une disposition de clavier russe ou ukrainienne.\n• Les éléments techniques sans rapport avec le programme ont été retirés de son menu.\n• Espacement plus soigné entre les icônes et le texte dans les étapes, les étiquettes et le champ de recherche.",
+      "es": "• El código de compra ya se pega en la ventana de activación con Cmd+V también con la distribución de teclado rusa o ucraniana.\n• Se quitaron del menú del programa los elementos de servicio que no tenían que ver con él.\n• Espaciado más cuidado entre iconos y texto en las etapas, las etiquetas y el campo de búsqueda.",
+      "it": "• Il codice di acquisto ora si incolla nella finestra di attivazione con Cmd+V anche con il layout di tastiera russo o ucraino.\n• Dal menu del programma sono state tolte le voci di servizio che non lo riguardavano.\n• Spaziatura più curata tra icone e testo nelle fasi, nelle etichette e nel campo di ricerca.",
+      "pt": "• O código de compra passa a ser colado na janela de ativação com Cmd+V também com o teclado em russo ou ucraniano.\n• Foram retirados do menu do programa os itens de serviço que não tinham a ver com ele.\n• Espaçamento mais cuidado entre ícones e texto nas etapas, etiquetas e no campo de pesquisa.",
+      "pl": "• Kod zakupu można teraz wkleić w oknie aktywacji skrótem Cmd+V także przy rosyjskim lub ukraińskim układzie klawiatury.\n• Z menu programu usunięto pozycje serwisowe, które go nie dotyczyły.\n• Staranniejsze odstępy między ikonami a tekstem w etapach, etykietach i polu wyszukiwania."
     },
-    "sha256": "0a244d14ec8a27bd66ea819283200bf0e70500d484ea1a8818577ddb2ab865a9",
-    "bytes": 1618040585,
+    "sha256": "a0d7b39aea6f1dc09bf1813dedb3138a24c3dfa92687f25f6fda92659c6dfeb3",
+    "bytes": 1618164296,
     "unpacked_mb": 2792
   }
 }
