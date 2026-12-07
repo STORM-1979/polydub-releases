@@ -22,23 +22,23 @@
     "unpacked_mb": 4187
   },
   "mac": {
-    "version": "1.0.13",
-    "date": "2026-12-05",
-    "file": "PaliyTech-Dubbing-1.0.13-mac-x86_64.dmg",
+    "version": "1.0.14",
+    "date": "2026-12-07",
+    "file": "PaliyTech-Dubbing-1.0.14-mac-x86_64.dmg",
     "size_mb": 1545,
     "notes": {
-      "ru": "• Новые мужские онлайн-голоса для русского и немецкого: прежний голос Microsoft больше не выдаёт, а немецкий звучал с французским акцентом.\n• Если Microsoft уберёт или подменит голос, программа сразу возьмёт замену того же пола.\n• Новая иконка программы — наш робот: её легко узнать в Dock.",
-      "uk": "• Нові чоловічі онлайн-голоси для російської та німецької: колишній голос Microsoft більше не видає, а німецька звучала з французьким акцентом.\n• Якщо Microsoft прибере або підмінить голос, програма одразу візьме заміну тієї ж статі.\n• Нова іконка програми — наш робот: її легко впізнати в Dock.",
-      "en": "• New male online voices for Russian and German: Microsoft no longer provides the previous voice, and German sounded with a French accent.\n• If Microsoft removes or swaps a voice, the program immediately picks a replacement of the same gender.\n• New program icon — our robot: easy to spot in the Dock.",
-      "de": "• Neue männliche Online-Stimmen für Russisch und Deutsch: Microsoft stellt die bisherige Stimme nicht mehr bereit, und Deutsch klang mit französischem Akzent.\n• Entfernt oder ersetzt Microsoft eine Stimme, wählt das Programm sofort einen Ersatz desselben Geschlechts.\n• Neues Programmsymbol — unser Roboter: im Dock leicht zu erkennen.",
-      "fr": "• Nouvelles voix masculines en ligne pour le russe et l'allemand : Microsoft ne fournit plus l'ancienne voix, et l'allemand avait un accent français.\n• Si Microsoft retire ou remplace une voix, le programme choisit aussitôt une voix de remplacement du même genre.\n• Nouvelle icône du programme — notre robot : facile à repérer dans le Dock.",
-      "es": "• Nuevas voces masculinas en línea para ruso y alemán: Microsoft ya no ofrece la voz anterior, y el alemán sonaba con acento francés.\n• Si Microsoft retira o cambia una voz, el programa elige al instante una sustituta del mismo género.\n• Nuevo icono del programa — nuestro robot: fácil de reconocer en el Dock.",
-      "it": "• Nuove voci maschili online per russo e tedesco: Microsoft non fornisce più la voce precedente, e il tedesco suonava con accento francese.\n• Se Microsoft rimuove o sostituisce una voce, il programma sceglie subito una sostituta dello stesso genere.\n• Nuova icona del programma — il nostro robot: facile da riconoscere nel Dock.",
-      "pt": "• Novas vozes masculinas online para russo e alemão: a Microsoft deixou de fornecer a voz anterior, e o alemão soava com sotaque francês.\n• Se a Microsoft retirar ou trocar uma voz, o programa escolhe de imediato uma substituta do mesmo género.\n• Novo ícone do programa — o nosso robô: fácil de reconhecer no Dock.",
-      "pl": "• Nowe męskie głosy online dla rosyjskiego i niemieckiego: Microsoft nie udostępnia już poprzedniego głosu, a niemiecki brzmiał z francuskim akcentem.\n• Jeśli Microsoft usunie lub podmieni głos, program od razu wybierze zastępczy głos tej samej płci.\n• Nowa ikona programu — nasz robot: łatwo ją rozpoznać w Docku."
+      "ru": "• Новый русский женский онлайн-голос — Талита: прежний голос Microsoft почти перестал отвечать, и его реплики читал офлайн-голос.\n• Если загрузка модели или голоса почти остановилась, программа сама переподключается и продолжает с того же места.\n• В тёмной теме выделенный текст больше не светится светлым пятном.\n• У окна «Журнал обработки» — тёмная полоса прокрутки.",
+      "uk": "• Новий російський жіночий онлайн-голос — Таліта: колишній голос Microsoft майже перестав відповідати, і його репліки читав офлайн-голос.\n• Якщо завантаження моделі чи голосу майже зупинилося, програма сама перепідключається й продовжує з того ж місця.\n• У темній темі виділений текст більше не світиться світлою плямою.\n• У вікна «Журнал обробки» — темна смуга прокрутки.",
+      "en": "• New Russian female online voice — Thalita: Microsoft's previous voice almost stopped responding, so its lines were read by the offline voice.\n• If a model or voice download nearly stalls, the program reconnects by itself and continues from where it stopped.\n• In the dark theme, selected text no longer shows up as a light spot.\n• The Processing log window now has a dark scrollbar.",
+      "de": "• Neue russische weibliche Online-Stimme — Thalita: Die bisherige Microsoft-Stimme antwortete kaum noch, daher las die Offline-Stimme ihre Sätze.\n• Stockt der Download eines Modells oder einer Stimme fast, verbindet sich das Programm selbst neu und macht an derselben Stelle weiter.\n• Im dunklen Design erscheint markierter Text nicht mehr als heller Fleck.\n• Das Fenster „Verarbeitungsprotokoll“ hat jetzt eine dunkle Bildlaufleiste.",
+      "fr": "• Nouvelle voix féminine russe en ligne — Thalita : l'ancienne voix de Microsoft ne répondait presque plus, et ses répliques étaient lues par la voix hors ligne.\n• Si le téléchargement d'un modèle ou d'une voix se bloque presque, le programme se reconnecte tout seul et reprend là où il s'était arrêté.\n• Dans le thème sombre, le texte sélectionné n'apparaît plus comme une tache claire.\n• La fenêtre « Journal de traitement » a maintenant une barre de défilement sombre.",
+      "es": "• Nueva voz femenina rusa en línea — Thalita: la voz anterior de Microsoft casi dejó de responder, y sus frases las leía la voz sin conexión.\n• Si la descarga de un modelo o de una voz casi se detiene, el programa se reconecta solo y continúa desde donde se quedó.\n• En el tema oscuro, el texto seleccionado ya no aparece como una mancha clara.\n• La ventana «Registro de procesamiento» ahora tiene una barra de desplazamiento oscura.",
+      "it": "• Nuova voce femminile russa online — Thalita: la voce precedente di Microsoft quasi non rispondeva più, e le sue battute venivano lette dalla voce offline.\n• Se il download di un modello o di una voce quasi si blocca, il programma si ricollega da solo e riprende da dove si era fermato.\n• Nel tema scuro, il testo selezionato non appare più come una macchia chiara.\n• La finestra «Log di elaborazione» ora ha una barra di scorrimento scura.",
+      "pt": "• Nova voz feminina russa online — Thalita: a voz anterior da Microsoft quase deixou de responder, e as suas falas eram lidas pela voz offline.\n• Se a transferência de um modelo ou de uma voz quase parar, o programa volta a ligar-se sozinho e continua de onde parou.\n• No tema escuro, o texto selecionado já não aparece como uma mancha clara.\n• A janela «Log de processamento» tem agora uma barra de deslocamento escura.",
+      "pl": "• Nowy rosyjski żeński głos online — Thalita: poprzedni głos Microsoftu prawie przestał odpowiadać, więc jego kwestie czytał głos offline.\n• Gdy pobieranie modelu lub głosu prawie stanie, program sam łączy się ponownie i wznawia od miejsca, w którym przerwał.\n• W ciemnym motywie zaznaczony tekst nie wygląda już jak jasna plama.\n• Okno „Dziennik przetwarzania” ma teraz ciemny pasek przewijania."
     },
-    "sha256": "1eeeb0900c7a3632c9dec0beabb6a2a38c8dc5bd1ad420d557afed7dec2f59e4",
-    "bytes": 1620438884,
+    "sha256": "f42a3e966a7a61e2c7989f0ff9fdd11768cf623bdfd128a44e7e326a1b78a2d3",
+    "bytes": 1620223569,
     "unpacked_mb": 2794
   }
 }
