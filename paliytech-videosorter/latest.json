@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "PaliyTech Video Sorter",
+ "win": {
+  "version": "1.0.0",
+  "date": "2026-12-14",
+  "file": "PaliyTechVideoSorter-Setup-1.0.0.exe",
+  "bytes": 51428967,
+  "sha256": "378b3687d532e787b6dcc0403f6f77c745e7491f7385f6b9152be95ffc011a6d",
+  "unpacked_mb": 54,
+  "size_mb": 49,
+  "notes": {
+   "en": "First release. Organize your video library on Windows, offline, with a plan you approve.",
+   "uk": "Перша версія. Лад у відеотеці на Windows, без інтернету й за планом, який ви схвалюєте.",
+   "de": "Erste Version. Ordnung in Ihrer Videosammlung unter Windows, offline und nach einem Plan, dem Sie zustimmen.",
+   "fr": "Première version. Mettez de l’ordre dans votre vidéothèque sous Windows, hors ligne, avec un plan que vous approuvez.",
+   "es": "Primera versión. Organiza tu videoteca en Windows, sin internet y con un plan que tú apruebas.",
+   "it": "Prima versione. Metti in ordine la tua videoteca su Windows, senza internet e con un piano che approvi tu.",
+   "pt": "Primeira versão. Organize sua videoteca no Windows, sem internet e com um plano aprovado por você.",
+   "pl": "Pierwsza wersja. Porządek w bibliotece wideo w Windows, bez internetu i według planu, który zatwierdzasz.",
+   "ru": "Первая версия. Порядок в видеотеке на Windows, без интернета и по плану, который одобряете вы."
+  }
+ },
+ "signature": "n1imRktmKZ7yxNVjXBkek/qJqF6asmN8AM8YlbyHY/mkS0fHRz2Ca3NFHymW5MrDiyH01yBZKuNUyuFRXJJDCQ=="
+}
