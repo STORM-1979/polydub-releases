@@ -36,11 +36,11 @@
       "pl": "Pierwsza wersja BookTech.\n• Sortowanie książek według kategorii i języków z podglądem planowanych przeniesień.\n• Wyszukiwanie duplikatów według zawartości i porównywanie skanów tego samego wydania.\n• Narzędzia PDF i wbudowany czytnik."
     },
     "file": "BookTech-1.0.0-mac-x86_64.dmg",
-    "sha256": "109d7530cd9ad60474cfef39c1d10893ba54bff8d01805f5abfca643a0ef16f4",
-    "bytes": 67346128,
-    "size_mb": 64,
+    "sha256": "dbba97e7559ffbd0f3323a659280d80100b1e3e72aee2ba9c3ccfd643d42381d",
+    "bytes": 66158234,
+    "size_mb": 63,
     "unpacked_mb": 113,
     "min_macos": "12.0"
   },
-  "signature": "VFh+VR8SxKZlalZBeEEZnZn9uSp5r8i3KVKOaw0PYXSfEerCqQpDlzrCO/rNU7UL3lzqeDEdDwR+6aRqM0SyDg=="
+  "signature": "1Nx1NUVNeST7H7DRqIIuy4H8ZcPcK/OJZqZej4mfUSidjOH9M1u5tEwF5VdUnC44kbB6gBHjSv4xW70j2FpKBQ=="
 }
