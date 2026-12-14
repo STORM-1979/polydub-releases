@@ -21,5 +21,26 @@
     "size_mb": 48,
     "unpacked_mb": 55
   },
-  "signature": "skaZzLLXDUJ/9tAvSZ8GB0z+JhuigV4blMfarWhfdhMs7tD3U4UNNcxhYpIBesEkQrutZJnd96jL5z0t8a88Ag=="
+  "mac": {
+    "version": "1.0.0",
+    "date": "2026-12-14",
+    "notes": {
+      "ru": "Первый выпуск BookTech.\n• Сортировка книг по категориям и языкам с просмотром плана перемещений.\n• Поиск дубликатов по содержимому и сравнение двойников-сканов.\n• Инструменты PDF и встроенная читалка.",
+      "uk": "Перший випуск BookTech.\n• Сортування книжок за категоріями й мовами з переглядом плану переміщень.\n• Пошук дублікатів за вмістом і порівняння сканів одного видання.\n• Інструменти PDF та вбудована читалка.",
+      "en": "First release of BookTech.\n• Sort books by category and language, with a preview of planned moves.\n• Find duplicates by content and compare scans of the same edition.\n• PDF tools and a built-in reader.",
+      "de": "Erste Version von BookTech.\n• Bücher nach Kategorien und Sprachen sortieren und geplante Verschiebungen vorab prüfen.\n• Duplikate anhand des Inhalts finden und Scans derselben Ausgabe vergleichen.\n• PDF-Werkzeuge und eine integrierte Leseansicht.",
+      "fr": "Première version de BookTech.\n• Classement des livres par catégorie et par langue, avec aperçu des déplacements prévus.\n• Recherche de doublons par contenu et comparaison des numérisations d’une même édition.\n• Outils PDF et liseuse intégrée.",
+      "es": "Primera versión de BookTech.\n• Ordena libros por categoría e idioma y revisa los movimientos previstos.\n• Encuentra duplicados por contenido y compara escaneos de una misma edición.\n• Herramientas PDF y lector integrado.",
+      "it": "Prima versione di BookTech.\n• Ordina i libri per categoria e lingua, con un’anteprima degli spostamenti previsti.\n• Trova duplicati in base al contenuto e confronta scansioni della stessa edizione.\n• Strumenti PDF e lettore integrato.",
+      "pt": "Primeira versão do BookTech.\n• Organize livros por categoria e idioma, com uma prévia dos movimentos planejados.\n• Encontre duplicatas pelo conteúdo e compare digitalizações da mesma edição.\n• Ferramentas PDF e leitor integrado.",
+      "pl": "Pierwsza wersja BookTech.\n• Sortowanie książek według kategorii i języków z podglądem planowanych przeniesień.\n• Wyszukiwanie duplikatów według zawartości i porównywanie skanów tego samego wydania.\n• Narzędzia PDF i wbudowany czytnik."
+    },
+    "file": "BookTech-1.0.0-mac-x86_64.dmg",
+    "sha256": "109d7530cd9ad60474cfef39c1d10893ba54bff8d01805f5abfca643a0ef16f4",
+    "bytes": 67346128,
+    "size_mb": 64,
+    "unpacked_mb": 113,
+    "min_macos": "12.0"
+  },
+  "signature": "VFh+VR8SxKZlalZBeEEZnZn9uSp5r8i3KVKOaw0PYXSfEerCqQpDlzrCO/rNU7UL3lzqeDEdDwR+6aRqM0SyDg=="
 }
