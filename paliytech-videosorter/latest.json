@@ -21,5 +21,26 @@
    "ru": "Первая версия. Порядок в видеотеке на Windows, без интернета и по плану, который одобряете вы."
   }
  },
- "signature": "n1imRktmKZ7yxNVjXBkek/qJqF6asmN8AM8YlbyHY/mkS0fHRz2Ca3NFHymW5MrDiyH01yBZKuNUyuFRXJJDCQ=="
+ "signature": "ina74cxlMyBfHqO6dWkxNagUGlYtwZ4MNnzFBaT8nOFWH/csL3sfyLWKB2drve1sVYL2A/d8OuLcT68AUlU0Aw==",
+ "mac": {
+  "version": "1.0.0",
+  "file": "PaliyTech-Video-Sorter-1.0.0-mac-x86_64.dmg",
+  "bytes": 45968522,
+  "sha256": "a6178358d25c524d64cddb80a4820ab20e7373620e00cd3ee93837f1da21bfcb",
+  "unpacked_mb": 89,
+  "size_mb": 44,
+  "min_macos": "12.0",
+  "date": "2026-12-16",
+  "notes": {
+   "en": "First release for Mac. Organize your video library on Mac (Intel, macOS 12 or later), offline, with a plan you approve.",
+   "uk": "Перша версія для Mac. Лад у відеотеці на Mac (Intel, macOS 12 і новіші), без інтернету й за планом, який ви схвалюєте.",
+   "de": "Erste Version für Mac. Ordnung in Ihrer Videosammlung auf dem Mac (Intel, macOS 12 oder neuer), offline und nach einem Plan, dem Sie zustimmen.",
+   "fr": "Première version pour Mac. Mettez de l’ordre dans votre vidéothèque sur Mac (Intel, macOS 12 ou version ultérieure), hors ligne, avec un plan que vous approuvez.",
+   "es": "Primera versión para Mac. Organiza tu videoteca en Mac (Intel, macOS 12 o posterior), sin internet y con un plan que tú apruebas.",
+   "it": "Prima versione per Mac. Metti in ordine la tua videoteca su Mac (Intel, macOS 12 o versioni successive), senza internet e con un piano che approvi tu.",
+   "pt": "Primeira versão para Mac. Organize sua videoteca no Mac (Intel, macOS 12 ou posterior), sem internet e com um plano aprovado por você.",
+   "pl": "Pierwsza wersja na Maca. Porządek w bibliotece wideo na Macu (Intel, macOS 12 lub nowszy), bez internetu i według planu, który zatwierdzasz.",
+   "ru": "Первая версия для Mac. Порядок в видеотеке на Mac (Intel, macOS 12 и новее), без интернета и по плану, который одобряете вы."
+  }
+ }
 }
