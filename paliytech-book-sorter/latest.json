@@ -2,45 +2,45 @@
   "schema": 1,
   "product": "BookTech",
   "win": {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "date": "2026-12-18",
     "notes": {
-      "ru": "Исправления BookTech 1.0.2.\n• Папки с книгами в архивах .fb2.zip теперь сортируются, и эти книги больше не попадают в предупреждение «Осиротеет».\n• Читалка меняет язык вместе с главным окном.\n• После сортировки страница «Дубли» просит найти дубликаты заново.",
-      "uk": "Виправлення BookTech 1.0.2.\n• Папки з книгами в архівах .fb2.zip тепер сортуються, а ці книги більше не потрапляють до попередження «Осиротіє».\n• Читалка змінює мову разом із головним вікном.\n• Після сортування сторінка «Дублікати» просить знайти дублікати знову.",
-      "en": "BookTech 1.0.2 fixes.\n• Folders with books in .fb2.zip archives now get sorted, and those books no longer appear in orphaned file warnings.\n• The reader changes language along with the main window.\n• After sorting, the Duplicates page asks you to find duplicates again.",
-      "de": "Korrekturen in BookTech 1.0.2.\n• Ordner mit Büchern in .fb2.zip-Archiven werden jetzt sortiert. Diese Bücher erscheinen nicht mehr in Warnungen zu verwaisten Dateien.\n• Die Leseansicht übernimmt die Sprache des Hauptfensters.\n• Nach dem Sortieren fordert die Seite „Duplikate“ zu einer neuen Suche auf.",
-      "fr": "Corrections de BookTech 1.0.2.\n• Les dossiers contenant des livres au format .fb2.zip sont désormais triés, et ces livres ne sont plus signalés comme des fichiers orphelins.\n• La liseuse change de langue en même temps que la fenêtre principale.\n• Après le tri, la page « Doublons » vous invite à relancer la recherche.",
-      "es": "Correcciones de BookTech 1.0.2.\n• Ya se ordenan las carpetas con libros en archivos .fb2.zip y esos libros ya no aparecen en avisos de archivos huérfanos.\n• El lector cambia de idioma junto con la ventana principal.\n• Tras ordenar, la página «Duplicados» te pide que vuelvas a buscarlos.",
-      "it": "Correzioni di BookTech 1.0.2.\n• Ora le cartelle con libri in archivi .fb2.zip vengono ordinate e questi libri non compaiono più negli avvisi sui file orfani.\n• Il lettore cambia lingua insieme alla finestra principale.\n• Dopo l’ordinamento, la pagina «Duplicati» invita a ripetere la ricerca.",
-      "pt": "Correções do BookTech 1.0.2.\n• Pastas com livros em arquivos .fb2.zip agora são organizadas, e esses livros não aparecem mais nos avisos de arquivos órfãos.\n• O leitor muda de idioma junto com a janela principal.\n• Depois da organização, a página “Duplicados” pede que você procure duplicados novamente.",
-      "pl": "Poprawki w BookTech 1.0.2.\n• Foldery z książkami w archiwach .fb2.zip są teraz sortowane, a te książki nie pojawiają się już w ostrzeżeniach o osieroconych plikach.\n• Czytnik zmienia język razem z głównym oknem.\n• Po sortowaniu strona „Duplikaty” prosi o ponowne wyszukanie duplikatów."
+      "ru": "Исправления BookTech 1.0.3.\n• Читалка меняет язык сразу, без обрезанных надписей. В узком окне кнопки видны целиком.\n• В окне «Что осиротеет» текст теперь идёт ровными строками.\n• В «Дублях» щелчок по заголовку столбца ✓ снимает все отметки или возвращает исходные.\n• После удаления дубликатов оставшиеся строки сразу видны, пока список обновляется.",
+      "uk": "Виправлення BookTech 1.0.3.\n• Читалка змінює мову одразу, без обрізаних написів. У вузькому вікні кнопки видно повністю.\n• У вікні про осиротілі файли текст тепер іде рівними рядками.\n• У «Дублікатах» натискання заголовка стовпця ✓ знімає всі позначки або повертає початкові.\n• Після видалення дублікатів решту рядків видно одразу, поки список оновлюється.",
+      "en": "BookTech 1.0.3 fixes.\n• The reader switches languages in one go without cutting off button labels. Buttons fit in narrow windows.\n• The orphaned files message now wraps naturally.\n• In Duplicates, click the ✓ column heading to clear all marks or restore the initial marks.\n• After deleting duplicates, the remaining entries stay visible while the list refreshes.",
+      "de": "Korrekturen in BookTech 1.0.3.\n• Die Leseansicht wechselt die Sprache auf einmal, ohne Beschriftungen abzuschneiden. Die Schaltflächen passen auch in schmale Fenster.\n• Der Hinweis zu verwaisten Dateien hat jetzt natürliche Zeilenumbrüche.\n• Unter „Duplikate“ entfernt ein Klick auf die Spaltenüberschrift ✓ alle Häkchen oder stellt die ursprüngliche Auswahl wieder her.\n• Nach dem Löschen von Duplikaten bleiben die übrigen Einträge während der Aktualisierung sichtbar.",
+      "fr": "Corrections de BookTech 1.0.3.\n• La liseuse change de langue d’un seul coup, sans couper les libellés. Les boutons restent visibles en entier dans une fenêtre étroite.\n• Le texte de l’avertissement sur les fichiers orphelins revient naturellement à la ligne.\n• Dans « Doublons », cliquez sur l’en-tête de la colonne ✓ pour tout décocher ou rétablir les coches initiales.\n• Après la suppression de doublons, les lignes restantes restent visibles pendant la mise à jour de la liste.",
+      "es": "Correcciones de BookTech 1.0.3.\n• El lector cambia de idioma de una vez sin cortar los textos de los botones. Los botones caben en ventanas estrechas.\n• El aviso de archivos huérfanos ahora se ajusta al ancho de la ventana.\n• En «Duplicados», haz clic en el encabezado de la columna ✓ para quitar todas las marcas o restaurar las iniciales.\n• Tras eliminar duplicados, las entradas restantes siguen a la vista mientras se actualiza la lista.",
+      "it": "Correzioni di BookTech 1.0.3.\n• Il lettore cambia lingua in un colpo solo, senza tagliare i testi. I pulsanti sono interamente visibili anche in una finestra stretta.\n• Il testo dell’avviso sui file orfani ora va a capo in modo naturale.\n• In «Duplicati», fai clic sull’intestazione della colonna ✓ per togliere tutte le spunte o ripristinare quelle iniziali.\n• Dopo l’eliminazione dei duplicati, le voci rimaste restano visibili mentre l’elenco si aggiorna.",
+      "pt": "Correções do BookTech 1.0.3.\n• O leitor muda de idioma de uma só vez, sem cortar os textos. Os botões aparecem por inteiro em janelas estreitas.\n• O texto do aviso sobre arquivos órfãos agora se ajusta à largura da janela.\n• Em “Duplicados”, clique no cabeçalho da coluna ✓ para desmarcar tudo ou restaurar as marcações iniciais.\n• Depois de excluir duplicados, os itens restantes continuam visíveis enquanto a lista é atualizada.",
+      "pl": "Poprawki w BookTech 1.0.3.\n• Czytnik zmienia język od razu, bez obcinania napisów. Przyciski mieszczą się także w wąskim oknie.\n• Tekst ostrzeżenia o osieroconych plikach dopasowuje się do szerokości okna.\n• W „Duplikatach” kliknij nagłówek kolumny ✓, aby usunąć wszystkie zaznaczenia lub przywrócić początkowe.\n• Po usunięciu duplikatów pozostałe pozycje są widoczne podczas odświeżania listy."
     },
-    "file": "BookTech-1.0.2-win.zip",
-    "sha256": "e8e9936e3ff0a6586bff2c37cb4dc95e8cf474e69e04491589acbd514ffbb52c",
-    "bytes": 50739518,
+    "file": "BookTech-1.0.3-win.zip",
+    "sha256": "84e242b6c4773d6fa2c266b43b282a6cb1e450a04d01770a8a90cb9170f662c2",
+    "bytes": 50744816,
     "size_mb": 48,
     "unpacked_mb": 55
   },
   "mac": {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "date": "2026-12-18",
     "notes": {
-      "ru": "Исправления BookTech 1.0.2.\n• Папки с книгами в архивах .fb2.zip теперь сортируются, и эти книги больше не попадают в предупреждение «Осиротеет».\n• Читалка меняет язык вместе с главным окном.\n• После сортировки страница «Дубли» просит найти дубликаты заново.",
-      "uk": "Виправлення BookTech 1.0.2.\n• Папки з книгами в архівах .fb2.zip тепер сортуються, а ці книги більше не потрапляють до попередження «Осиротіє».\n• Читалка змінює мову разом із головним вікном.\n• Після сортування сторінка «Дублікати» просить знайти дублікати знову.",
-      "en": "BookTech 1.0.2 fixes.\n• Folders with books in .fb2.zip archives now get sorted, and those books no longer appear in orphaned file warnings.\n• The reader changes language along with the main window.\n• After sorting, the Duplicates page asks you to find duplicates again.",
-      "de": "Korrekturen in BookTech 1.0.2.\n• Ordner mit Büchern in .fb2.zip-Archiven werden jetzt sortiert. Diese Bücher erscheinen nicht mehr in Warnungen zu verwaisten Dateien.\n• Die Leseansicht übernimmt die Sprache des Hauptfensters.\n• Nach dem Sortieren fordert die Seite „Duplikate“ zu einer neuen Suche auf.",
-      "fr": "Corrections de BookTech 1.0.2.\n• Les dossiers contenant des livres au format .fb2.zip sont désormais triés, et ces livres ne sont plus signalés comme des fichiers orphelins.\n• La liseuse change de langue en même temps que la fenêtre principale.\n• Après le tri, la page « Doublons » vous invite à relancer la recherche.",
-      "es": "Correcciones de BookTech 1.0.2.\n• Ya se ordenan las carpetas con libros en archivos .fb2.zip y esos libros ya no aparecen en avisos de archivos huérfanos.\n• El lector cambia de idioma junto con la ventana principal.\n• Tras ordenar, la página «Duplicados» te pide que vuelvas a buscarlos.",
-      "it": "Correzioni di BookTech 1.0.2.\n• Ora le cartelle con libri in archivi .fb2.zip vengono ordinate e questi libri non compaiono più negli avvisi sui file orfani.\n• Il lettore cambia lingua insieme alla finestra principale.\n• Dopo l’ordinamento, la pagina «Duplicati» invita a ripetere la ricerca.",
-      "pt": "Correções do BookTech 1.0.2.\n• Pastas com livros em arquivos .fb2.zip agora são organizadas, e esses livros não aparecem mais nos avisos de arquivos órfãos.\n• O leitor muda de idioma junto com a janela principal.\n• Depois da organização, a página “Duplicados” pede que você procure duplicados novamente.",
-      "pl": "Poprawki w BookTech 1.0.2.\n• Foldery z książkami w archiwach .fb2.zip są teraz sortowane, a te książki nie pojawiają się już w ostrzeżeniach o osieroconych plikach.\n• Czytnik zmienia język razem z głównym oknem.\n• Po sortowaniu strona „Duplikaty” prosi o ponowne wyszukanie duplikatów."
+      "ru": "Исправления BookTech 1.0.3.\n• Читалка меняет язык сразу, без обрезанных надписей. В узком окне кнопки видны целиком.\n• В окне «Что осиротеет» текст теперь идёт ровными строками.\n• В «Дублях» щелчок по заголовку столбца ✓ снимает все отметки или возвращает исходные.\n• После удаления дубликатов оставшиеся строки сразу видны, пока список обновляется.",
+      "uk": "Виправлення BookTech 1.0.3.\n• Читалка змінює мову одразу, без обрізаних написів. У вузькому вікні кнопки видно повністю.\n• У вікні про осиротілі файли текст тепер іде рівними рядками.\n• У «Дублікатах» натискання заголовка стовпця ✓ знімає всі позначки або повертає початкові.\n• Після видалення дублікатів решту рядків видно одразу, поки список оновлюється.",
+      "en": "BookTech 1.0.3 fixes.\n• The reader switches languages in one go without cutting off button labels. Buttons fit in narrow windows.\n• The orphaned files message now wraps naturally.\n• In Duplicates, click the ✓ column heading to clear all marks or restore the initial marks.\n• After deleting duplicates, the remaining entries stay visible while the list refreshes.",
+      "de": "Korrekturen in BookTech 1.0.3.\n• Die Leseansicht wechselt die Sprache auf einmal, ohne Beschriftungen abzuschneiden. Die Schaltflächen passen auch in schmale Fenster.\n• Der Hinweis zu verwaisten Dateien hat jetzt natürliche Zeilenumbrüche.\n• Unter „Duplikate“ entfernt ein Klick auf die Spaltenüberschrift ✓ alle Häkchen oder stellt die ursprüngliche Auswahl wieder her.\n• Nach dem Löschen von Duplikaten bleiben die übrigen Einträge während der Aktualisierung sichtbar.",
+      "fr": "Corrections de BookTech 1.0.3.\n• La liseuse change de langue d’un seul coup, sans couper les libellés. Les boutons restent visibles en entier dans une fenêtre étroite.\n• Le texte de l’avertissement sur les fichiers orphelins revient naturellement à la ligne.\n• Dans « Doublons », cliquez sur l’en-tête de la colonne ✓ pour tout décocher ou rétablir les coches initiales.\n• Après la suppression de doublons, les lignes restantes restent visibles pendant la mise à jour de la liste.",
+      "es": "Correcciones de BookTech 1.0.3.\n• El lector cambia de idioma de una vez sin cortar los textos de los botones. Los botones caben en ventanas estrechas.\n• El aviso de archivos huérfanos ahora se ajusta al ancho de la ventana.\n• En «Duplicados», haz clic en el encabezado de la columna ✓ para quitar todas las marcas o restaurar las iniciales.\n• Tras eliminar duplicados, las entradas restantes siguen a la vista mientras se actualiza la lista.",
+      "it": "Correzioni di BookTech 1.0.3.\n• Il lettore cambia lingua in un colpo solo, senza tagliare i testi. I pulsanti sono interamente visibili anche in una finestra stretta.\n• Il testo dell’avviso sui file orfani ora va a capo in modo naturale.\n• In «Duplicati», fai clic sull’intestazione della colonna ✓ per togliere tutte le spunte o ripristinare quelle iniziali.\n• Dopo l’eliminazione dei duplicati, le voci rimaste restano visibili mentre l’elenco si aggiorna.",
+      "pt": "Correções do BookTech 1.0.3.\n• O leitor muda de idioma de uma só vez, sem cortar os textos. Os botões aparecem por inteiro em janelas estreitas.\n• O texto do aviso sobre arquivos órfãos agora se ajusta à largura da janela.\n• Em “Duplicados”, clique no cabeçalho da coluna ✓ para desmarcar tudo ou restaurar as marcações iniciais.\n• Depois de excluir duplicados, os itens restantes continuam visíveis enquanto a lista é atualizada.",
+      "pl": "Poprawki w BookTech 1.0.3.\n• Czytnik zmienia język od razu, bez obcinania napisów. Przyciski mieszczą się także w wąskim oknie.\n• Tekst ostrzeżenia o osieroconych plikach dopasowuje się do szerokości okna.\n• W „Duplikatach” kliknij nagłówek kolumny ✓, aby usunąć wszystkie zaznaczenia lub przywrócić początkowe.\n• Po usunięciu duplikatów pozostałe pozycje są widoczne podczas odświeżania listy."
     },
-    "file": "BookTech-1.0.2-mac-x86_64.dmg",
-    "sha256": "ab7d19876db50bd816c35cf4d08c39f1b45374fc7d9e6bdb5e2da6c94844744a",
-    "bytes": 67290913,
+    "file": "BookTech-1.0.3-mac-x86_64.dmg",
+    "sha256": "dfeeeae9b8d1a2c9c7ca907f9d66de470e7367f7a1413301410edab820b97102",
+    "bytes": 67110040,
     "size_mb": 64,
     "unpacked_mb": 113,
     "min_macos": "12.0"
   },
-  "signature": "ByHAdU7RlUYRHujA+we4e8bCjYgQm3OoWg4fQuG9dSxxlN/4gcmEAYX18omXPTYtFUQ3qsGRQf2vyjxDL6BSAg=="
+  "signature": "6vDD26nERQ29RdsJmusxPul0mBy8LfLLJGGaK1lbw2h6Wmr481AVAfbYL2KzCANH/uFMqOvgf4Xsk9j8E49PCA=="
 }
