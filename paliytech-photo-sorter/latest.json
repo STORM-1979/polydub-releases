@@ -2,32 +2,32 @@
   "schema": 1,
   "product": "PaliyTech Photo Sorter",
   "win": {
-    "version": "1.0.3",
-    "date": "2026-12-14",
-    "file": "PaliyTechPhotoSorter-v1.0.3-win64.zip",
+    "version": "1.0.4",
+    "date": "2026-12-18",
+    "file": "PaliyTechPhotoSorter-v1.0.4-win64.zip",
     "size_mb": 40,
-    "bytes": 41608661,
-    "sha256": "e971d386b13ee3b65583f228aa37ec27c5057adbedabaf01409614c75c270127",
+    "bytes": 41618334,
+    "sha256": "19ea555e5faf8fb3d7e19264a541c63913b5d1b215d6683492a9e85dbbb50c20",
     "unpacked_mb": 91,
     "notes": {
-      "ru": "Первый выпуск PaliyTech Photo Sorter — для Windows и macOS.\n• План перед каждым перемещением, отмена любой сортировки в «Журнале».\n• Ручные папки защищены по умолчанию: сортируются только свалки камер, телефонов и мессенджеров.\n• Фотоархив по дате съёмки, скриншоты и фото из мессенджеров — в отдельные папки.\n• Точные копии и похожие снимки с двумя кадрами рядом; удаление только в Корзину.\n• HEIC с миниатюрами, RAW, пары RAW+JPEG и «живые фото» iPhone.\n• 16 языков окна, 4 темы, перетаскивание папок, обновления одной кнопкой.",
-      "uk": "Перший випуск PaliyTech Photo Sorter — для Windows і macOS.\n• План перед кожним переміщенням, скасування будь-якого сортування в «Журналі».\n• Власні папки захищено за замовчуванням: сортуються лише звалища камер, телефонів і месенджерів.\n• Фотоархів за датою зйомки, скріншоти й фото з месенджерів — в окремі папки.\n• Точні копії та схожі знімки з двома кадрами поруч; видалення лише в Кошик (на Mac — у Смітник).\n• HEIC з мініатюрами, RAW, пари RAW+JPEG і «живі фото» iPhone.\n• 16 мов вікна, 4 теми, перетягування папок, оновлення однією кнопкою.",
-      "en": "The first release of PaliyTech Photo Sorter, for Windows and macOS.\n• A plan before every move; undo any sort in History.\n• Personal folders are protected by default: only camera, phone, and messenger dump folders get sorted.\n• Photo Archive by date taken; screenshots and messenger photos go to separate folders.\n• Exact copies and similar photos, compared side by side; deletion only to the Recycle Bin (Trash on Mac).\n• HEIC with previews, RAW, RAW+JPEG pairs, and iPhone Live Photos.\n• 16 window languages, 4 themes, drag and drop of folders, one-click updates."
+      "ru": "Исправления.\n• macOS: меню программы и кнопка выбора папки — на языке окна.\n• После смены языка переключателем внизу слева выход больше не спрашивает о несохранённом «Оформлении».",
+      "uk": "Виправлення.\n• macOS: меню програми та кнопка вибору папки — мовою вікна.\n• Після зміни мови перемикачем унизу ліворуч вихід більше не питає про незбережене «Оформлення».",
+      "en": "Fixes.\n• macOS: the app menu and the folder picker button now use the window language.\n• After changing the language with the switcher at the bottom left, quitting no longer asks about unsaved Appearance settings."
     }
   },
   "mac": {
-    "version": "1.0.3",
-    "date": "2026-12-14",
-    "file": "PaliyTech-Photo-Sorter-1.0.3-mac-x86_64.dmg",
+    "version": "1.0.4",
+    "date": "2026-12-18",
+    "file": "PaliyTech-Photo-Sorter-1.0.4-mac-x86_64.dmg",
     "size_mb": 40,
-    "bytes": 41195696,
-    "sha256": "8b34e549b95d79ebd2a5ba4e9578f5883985e5622d7e039aa69298f47a501b08",
+    "bytes": 41201827,
+    "sha256": "e29c1601512db59896718795841a566c8dc71125f70286b9ba75b875dcec34ba",
     "unpacked_mb": 96,
     "min_macos": "12.0",
     "notes": {
-      "ru": "Первый выпуск PaliyTech Photo Sorter — для Windows и macOS.\n• План перед каждым перемещением, отмена любой сортировки в «Журнале».\n• Ручные папки защищены по умолчанию: сортируются только свалки камер, телефонов и мессенджеров.\n• Фотоархив по дате съёмки, скриншоты и фото из мессенджеров — в отдельные папки.\n• Точные копии и похожие снимки с двумя кадрами рядом; удаление только в Корзину.\n• HEIC с миниатюрами, RAW, пары RAW+JPEG и «живые фото» iPhone.\n• 16 языков окна, 4 темы, перетаскивание папок, обновления одной кнопкой.",
-      "uk": "Перший випуск PaliyTech Photo Sorter — для Windows і macOS.\n• План перед кожним переміщенням, скасування будь-якого сортування в «Журналі».\n• Власні папки захищено за замовчуванням: сортуються лише звалища камер, телефонів і месенджерів.\n• Фотоархів за датою зйомки, скріншоти й фото з месенджерів — в окремі папки.\n• Точні копії та схожі знімки з двома кадрами поруч; видалення лише в Кошик (на Mac — у Смітник).\n• HEIC з мініатюрами, RAW, пари RAW+JPEG і «живі фото» iPhone.\n• 16 мов вікна, 4 теми, перетягування папок, оновлення однією кнопкою.",
-      "en": "The first release of PaliyTech Photo Sorter, for Windows and macOS.\n• A plan before every move; undo any sort in History.\n• Personal folders are protected by default: only camera, phone, and messenger dump folders get sorted.\n• Photo Archive by date taken; screenshots and messenger photos go to separate folders.\n• Exact copies and similar photos, compared side by side; deletion only to the Recycle Bin (Trash on Mac).\n• HEIC with previews, RAW, RAW+JPEG pairs, and iPhone Live Photos.\n• 16 window languages, 4 themes, drag and drop of folders, one-click updates."
+      "ru": "Исправления.\n• macOS: меню программы и кнопка выбора папки — на языке окна.\n• После смены языка переключателем внизу слева выход больше не спрашивает о несохранённом «Оформлении».",
+      "uk": "Виправлення.\n• macOS: меню програми та кнопка вибору папки — мовою вікна.\n• Після зміни мови перемикачем унизу ліворуч вихід більше не питає про незбережене «Оформлення».",
+      "en": "Fixes.\n• macOS: the app menu and the folder picker button now use the window language.\n• After changing the language with the switcher at the bottom left, quitting no longer asks about unsaved Appearance settings."
     }
   }
 }
