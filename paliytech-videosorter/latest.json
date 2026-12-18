@@ -2,26 +2,25 @@
  "schema": 1,
  "product": "PaliyTech Video Sorter",
  "win": {
-  "version": "1.0.0",
-  "date": "2026-12-14",
-  "file": "PaliyTechVideoSorter-Setup-1.0.0.exe",
-  "bytes": 51428967,
-  "sha256": "378b3687d532e787b6dcc0403f6f77c745e7491f7385f6b9152be95ffc011a6d",
+  "version": "1.0.1",
+  "date": "2026-12-18",
+  "file": "PaliyTechVideoSorter-Setup-1.0.1.exe",
+  "bytes": 51448673,
+  "sha256": "0daee7c7bf2581f726684d338d7157fb0b9c39c6573a315d1976e4caefb90e57",
   "unpacked_mb": 54,
   "size_mb": 49,
   "notes": {
-   "en": "First release. Organize your video library on Windows, offline, with a plan you approve.",
-   "uk": "Перша версія. Лад у відеотеці на Windows, без інтернету й за планом, який ви схвалюєте.",
-   "de": "Erste Version. Ordnung in Ihrer Videosammlung unter Windows, offline und nach einem Plan, dem Sie zustimmen.",
-   "fr": "Première version. Mettez de l’ordre dans votre vidéothèque sous Windows, hors ligne, avec un plan que vous approuvez.",
-   "es": "Primera versión. Organiza tu videoteca en Windows, sin internet y con un plan que tú apruebas.",
-   "it": "Prima versione. Metti in ordine la tua videoteca su Windows, senza internet e con un piano che approvi tu.",
-   "pt": "Primeira versão. Organize sua videoteca no Windows, sem internet e com um plano aprovado por você.",
-   "pl": "Pierwsza wersja. Porządek w bibliotece wideo w Windows, bez internetu i według planu, który zatwierdzasz.",
-   "ru": "Первая версия. Порядок в видеотеке на Windows, без интернета и по плану, который одобряете вы."
+   "en": "Fixes based on your feedback. Duplicates: the program suggests keeping the original and moving the copy to the Recycle Bin (“Copy…”, “(1)”, or the “Copies” folder). The first search in a large video library no longer stalls, and the window stays responsive. Ctrl+V pastes the purchase code with any keyboard layout. The “User guide” opens offline. If there’s no internet connection, the update check explains that clearly. The License Agreement has been updated to version 1.2. One purchase covers up to three computers in any combination of Windows and macOS. The program will ask you to accept the agreement once.",
+   "uk": "Виправлено за відгуками. Дублікати: програма пропонує залишити оригінал, а копію перемістити в Кошик («Копія…», «(1)», папка «Копії»). Перший пошук у великій відеотеці більше не зупиняється, а вікно не зависає. Код покупки можна вставити через Ctrl+V за будь-якої розкладки клавіатури. «Посібник» відкривається без інтернету. Якщо немає зв’язку, під час перевірки оновлень програма чітко про це повідомляє. Оновлено ліцензійну угоду (редакція 1.2): одна покупка охоплює до трьох комп’ютерів з Windows або macOS у будь-якому поєднанні. Програма попросить прийняти угоду один раз.",
+   "de": "Korrekturen auf Basis Ihrer Rückmeldungen. Duplikate: Das Programm schlägt vor, das Original zu behalten und die Kopie in den Papierkorb zu verschieben („Kopie…“, „(1)“ oder Ordner „Kopien“). Die erste Suche in einer großen Videosammlung stockt nicht mehr und das Fenster bleibt bedienbar. Der Kaufcode lässt sich bei jedem Tastaturlayout mit Ctrl+V einfügen. Das „Handbuch“ öffnet sich offline. Fehlt die Internetverbindung, meldet die Updateprüfung das klar. Die Lizenzvereinbarung wurde aktualisiert (Version 1.2). Ein Kauf gilt für bis zu drei Computer mit Windows oder macOS in beliebiger Kombination. Das Programm bittet Sie einmal, der Vereinbarung zuzustimmen.",
+   "fr": "Corrections suite à vos retours. Doublons : le logiciel propose de conserver l’original et de mettre la copie dans la Corbeille (« Copie… », « (1) » ou dossier « Copies »). La première recherche dans une grande vidéothèque ne se bloque plus et la fenêtre reste réactive. Ctrl+V permet de coller le code d’achat quelle que soit la disposition du clavier. Le « Guide d’utilisation » s’ouvre hors ligne. La vérification des mises à jour signale clairement l’absence de connexion. Le contrat de licence (version 1.2) a été mis à jour. Un achat couvre jusqu’à trois ordinateurs sous Windows ou macOS, dans n’importe quelle combinaison. Le logiciel vous demandera de l’accepter une seule fois.",
+   "es": "Correcciones a partir de tus comentarios. Duplicados: el programa sugiere conservar el original y mover la copia a la Papelera de reciclaje («Copia…», «(1)» o carpeta «Copias»). La primera búsqueda en una videoteca grande ya no se atasca y la ventana sigue respondiendo. Puedes pegar el código de compra con Ctrl+V en cualquier distribución de teclado. El «Manual» se abre sin internet. La comprobación de actualizaciones avisa claramente si no hay conexión. Se ha actualizado el acuerdo de licencia (versión 1.2). Una compra cubre hasta tres equipos con Windows o macOS en cualquier combinación. El programa te pedirá que lo aceptes una sola vez.",
+   "it": "Correzioni in base alle tue segnalazioni. Duplicati: il programma suggerisce di conservare l’originale e spostare la copia nel Cestino («Copia…», «(1)» o cartella «Copie»). La prima ricerca in una grande videoteca non si blocca più e la finestra continua a rispondere. Puoi incollare il codice d'acquisto con Ctrl+V con qualsiasi layout di tastiera. Il «Manuale» si apre senza internet. La verifica degli aggiornamenti segnala chiaramente se manca la connessione. Il contratto di licenza è stato aggiornato (versione 1.2). Un acquisto copre fino a tre computer con Windows o macOS in qualsiasi combinazione. Il programma ti chiederà di accettarlo una sola volta.",
+   "pt": "Correções com base no seu feedback. Duplicatas: o programa sugere manter o original e mover a cópia para a Lixeira (“Cópia…”, “(1)” ou pasta “Cópias”). A primeira busca em uma videoteca grande não fica mais travada, e a janela continua respondendo. Você pode colar o código de compra com Ctrl+V em qualquer layout de teclado. O “Guia do usuário” abre sem internet. A verificação de atualizações avisa claramente quando não há conexão. O contrato de licença foi atualizado (versão 1.2). Uma compra cobre até três computadores com Windows ou macOS em qualquer combinação. O programa vai pedir que você aceite o contrato uma única vez.",
+   "pl": "Poprawki na podstawie Waszych uwag. Duplikaty: program sugeruje zachowanie oryginału i przeniesienie kopii do Kosza („Kopia…”, „(1)” lub folder „Kopie”). Pierwsze wyszukiwanie w dużej bibliotece wideo już się nie zacina, a okno nadal reaguje. Kod zakupu można wkleić skrótem Ctrl+V przy dowolnym układzie klawiatury. „Podręcznik” otwiera się bez internetu. Przy sprawdzaniu aktualizacji program jasno informuje o braku połączenia. Zaktualizowano umowę licencyjną (wersja 1.2). Jeden zakup obejmuje do trzech komputerów z systemem Windows lub macOS w dowolnej kombinacji. Program poprosi o zaakceptowanie umowy tylko raz.",
+   "ru": "Исправлено по отзывам. Дубликаты: программа предлагает оставить оригинал, а в Корзину — копию («Копия…», «(1)», папка «Копии»); первый поиск в большой видеотеке больше не замирает, и окно не «зависает». Код активации вставляется Ctrl+V на любой раскладке. «Руководство» открывается без интернета. Если нет связи, проверка обновлений говорит об этом понятно. Обновлено лицензионное соглашение (редакция 1.2): одна покупка — до трёх компьютеров с Windows или macOS в любом сочетании; программа попросит принять его один раз."
   }
  },
- "signature": "ina74cxlMyBfHqO6dWkxNagUGlYtwZ4MNnzFBaT8nOFWH/csL3sfyLWKB2drve1sVYL2A/d8OuLcT68AUlU0Aw==",
  "mac": {
   "version": "1.0.0",
   "file": "PaliyTech-Video-Sorter-1.0.0-mac-x86_64.dmg",
@@ -42,5 +41,6 @@
    "pl": "Pierwsza wersja na Maca. Porządek w bibliotece wideo na Macu (Intel, macOS 12 lub nowszy), bez internetu i według planu, który zatwierdzasz.",
    "ru": "Первая версия для Mac. Порядок в видеотеке на Mac (Intel, macOS 12 и новее), без интернета и по плану, который одобряете вы."
   }
- }
+ },
+ "signature": "I0BNYlvQCfBFMtULTLy7ltozhUKVKRis89uRdZDOpZUbSFo0OIZRd1o8fOE8wE7mfOmOz0odEBaD/esQQdAjBQ=="
 }
