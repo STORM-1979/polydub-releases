@@ -22,25 +22,25 @@
   }
  },
  "mac": {
-  "version": "1.0.1",
-  "file": "PaliyTech-Video-Sorter-1.0.1-mac-x86_64.dmg",
-  "bytes": 45987901,
-  "sha256": "71b57b1449a6c65ad3df3e5dfe5b20adc5c5c16007541eeaa033f43a6aa55112",
+  "version": "1.0.2",
+  "file": "PaliyTech-Video-Sorter-1.0.2-mac-x86_64.dmg",
+  "bytes": 44375445,
+  "sha256": "6cb2c2ae4f0f3af4ba57e3a513ecd4d3f6920586cdbb040d69c9e574f0935419",
   "unpacked_mb": 89,
-  "size_mb": 44,
+  "size_mb": 42,
   "min_macos": "12.0",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "notes": {
-   "en": "Fixes based on your feedback. Duplicates: the program suggests keeping the original and moving the copy to the Trash (“Copy…”, “(1)”, or the “Copies” folder). The first search in a large video library no longer stalls, and the window stays responsive. The “User guide” opens offline. If there’s no internet connection, the update check explains that clearly. The License Agreement has been updated to version 1.2. One purchase covers up to three computers in any combination of Windows and macOS. The program will ask you to accept the agreement once.",
-   "uk": "Виправлено за відгуками. Дублікати: програма пропонує залишити оригінал, а копію перемістити в Кошик («Копія…», «(1)», папка «Копії»). Перший пошук у великій відеотеці більше не зупиняється, а вікно не зависає. «Посібник» відкривається без інтернету. Якщо немає зв’язку, під час перевірки оновлень програма чітко про це повідомляє. Оновлено ліцензійну угоду (редакція 1.2): одна покупка охоплює до трьох комп’ютерів з Windows або macOS у будь-якому поєднанні. Програма попросить прийняти угоду один раз.",
-   "de": "Korrekturen auf Basis Ihrer Rückmeldungen. Duplikate: Das Programm schlägt vor, das Original zu behalten und die Kopie in den Papierkorb zu verschieben („Kopie…“, „(1)“ oder Ordner „Kopien“). Die erste Suche in einer großen Videosammlung stockt nicht mehr und das Fenster bleibt bedienbar. Das „Handbuch“ öffnet sich offline. Fehlt die Internetverbindung, meldet die Updateprüfung das klar. Die Lizenzvereinbarung wurde aktualisiert (Version 1.2). Ein Kauf gilt für bis zu drei Computer mit Windows oder macOS in beliebiger Kombination. Das Programm bittet Sie einmal, der Vereinbarung zuzustimmen.",
-   "fr": "Corrections suite à vos retours. Doublons : le logiciel propose de conserver l’original et de mettre la copie dans la Corbeille (« Copie… », « (1) » ou dossier « Copies »). La première recherche dans une grande vidéothèque ne se bloque plus et la fenêtre reste réactive. Le « Guide d’utilisation » s’ouvre hors ligne. La vérification des mises à jour signale clairement l’absence de connexion. Le contrat de licence (version 1.2) a été mis à jour. Un achat couvre jusqu’à trois ordinateurs sous Windows ou macOS, dans n’importe quelle combinaison. Le logiciel vous demandera de l’accepter une seule fois.",
-   "es": "Correcciones a partir de tus comentarios. Duplicados: el programa sugiere conservar el original y mover la copia a la Papelera de reciclaje («Copia…», «(1)» o carpeta «Copias»). La primera búsqueda en una videoteca grande ya no se atasca y la ventana sigue respondiendo. El «Manual» se abre sin internet. La comprobación de actualizaciones avisa claramente si no hay conexión. Se ha actualizado el acuerdo de licencia (versión 1.2). Una compra cubre hasta tres equipos con Windows o macOS en cualquier combinación. El programa te pedirá que lo aceptes una sola vez.",
-   "it": "Correzioni in base alle tue segnalazioni. Duplicati: il programma suggerisce di conservare l’originale e spostare la copia nel Cestino («Copia…», «(1)» o cartella «Copie»). La prima ricerca in una grande videoteca non si blocca più e la finestra continua a rispondere. Il «Manuale» si apre senza internet. La verifica degli aggiornamenti segnala chiaramente se manca la connessione. Il contratto di licenza è stato aggiornato (versione 1.2). Un acquisto copre fino a tre computer con Windows o macOS in qualsiasi combinazione. Il programma ti chiederà di accettarlo una sola volta.",
-   "pt": "Correções com base no seu feedback. Duplicatas: o programa sugere manter o original e mover a cópia para a Lixeira (“Cópia…”, “(1)” ou pasta “Cópias”). A primeira busca em uma videoteca grande não fica mais travada, e a janela continua respondendo. O “Guia do usuário” abre sem internet. A verificação de atualizações avisa claramente quando não há conexão. O contrato de licença foi atualizado (versão 1.2). Uma compra cobre até três computadores com Windows ou macOS em qualquer combinação. O programa vai pedir que você aceite o contrato uma única vez.",
-   "pl": "Poprawki na podstawie Waszych uwag. Duplikaty: program sugeruje zachowanie oryginału i przeniesienie kopii do Kosza („Kopia…”, „(1)” lub folder „Kopie”). Pierwsze wyszukiwanie w dużej bibliotece wideo już się nie zacina, a okno nadal reaguje. „Podręcznik” otwiera się bez internetu. Przy sprawdzaniu aktualizacji program jasno informuje o braku połączenia. Zaktualizowano umowę licencyjną (wersja 1.2). Jeden zakup obejmuje do trzech komputerów z systemem Windows lub macOS w dowolnej kombinacji. Program poprosi o zaakceptowanie umowy tylko raz.",
-   "ru": "Исправлено по отзывам. Дубликаты: программа предлагает оставить оригинал, а в Корзину — копию («Копия…», «(1)», папка «Копии»); первый поиск в большой видеотеке больше не замирает, и окно не «зависает». «Руководство» открывается без интернета. Если нет связи, проверка обновлений говорит об этом понятно. Обновлено лицензионное соглашение (редакция 1.2): одна покупка — до трёх компьютеров с Windows или macOS в любом сочетании; программа попросит принять его один раз."
+   "en": "The program now recognizes films made before 1930, such as “Metropolis 1927”, and includes the year in their titles. Frame numbers, resolution and bitrate in filenames are no longer mistaken for years.",
+   "uk": "Програма тепер розпізнає фільми, зняті до 1930 року, як-от «Metropolis 1927», і додає рік до їхніх назв. Номери кадрів, роздільна здатність і бітрейт у назві файлу більше не сприймаються як рік.",
+   "de": "Das Programm erkennt jetzt auch Filme aus der Zeit vor 1930, etwa „Metropolis 1927“, und nimmt das Jahr in den Titel auf. Bildnummern, Auflösung und Bitrate im Dateinamen werden nicht mehr mit dem Jahr verwechselt.",
+   "fr": "Le logiciel reconnaît désormais les films sortis avant 1930, comme « Metropolis 1927 », et ajoute l’année à leur titre. Les numéros d’image, la résolution et le débit binaire dans le nom du fichier ne sont plus pris pour une année.",
+   "es": "El programa ya reconoce las películas anteriores a 1930, como «Metropolis 1927», e incluye el año en el título. Los números de fotograma, la resolución y la tasa de bits en el nombre del archivo ya no se confunden con el año.",
+   "it": "Il programma ora riconosce i film precedenti al 1930, come «Metropolis 1927», e include l’anno nel titolo. I numeri dei fotogrammi, la risoluzione e il bitrate nel nome del file non vengono più scambiati per l’anno.",
+   "pt": "O programa agora reconhece filmes lançados antes de 1930, como «Metropolis 1927», e inclui o ano no título. Números de quadros, resolução e taxa de bits no nome do arquivo não são mais confundidos com o ano.",
+   "pl": "Program rozpoznaje teraz filmy sprzed 1930 roku, takie jak „Metropolis 1927”, i dodaje rok do tytułu. Numery klatek, rozdzielczość i przepływność w nazwie pliku nie są już mylone z rokiem.",
+   "ru": "Старые фильмы с годом до 1930-го («Metropolis 1927») теперь распознаются как фильмы и получают год в названии. Номера кадров, разрешение и битрейт в имени файла больше не принимаются за год."
   }
  },
- "signature": "xT1xn0oNQPxCD12uMplnz3oQ5xZHCRY+vraPuZu/kMMBOUdqK5MERmWWLw4yXl7iGIZU9QrnW6o8Z5LpJ+slCQ=="
+ "signature": "g58gXcMAYd2Ff46jW42Y2+LoRDToEx6O31SifWV2nao1Rc82KwnUHBagMnUg6ldxanFk9MZ20WJxVLm8njGnAA=="
 }
