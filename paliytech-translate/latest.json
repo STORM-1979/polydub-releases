@@ -2,23 +2,23 @@
   "schema": 1,
   "product": "PaliyTech Translate",
   "win": {
-    "version": "1.1.9",
-    "date": "2026-12-18",
-    "file": "PaliyTechTranslate-v1.1.9-win64.zip",
+    "version": "1.1.10",
+    "date": "2026-12-19",
+    "file": "PaliyTechTranslate-v1.1.10-win64.zip",
     "size_mb": 343,
     "notes": {
-      "ru": "• При смене языка интерфейса или темы окно сразу показывает новый вид, без мелькания других разделов и пустого или белого окна.",
-      "uk": "• Під час зміни мови інтерфейсу чи теми вікно одразу набуває нового вигляду, без миготіння інших розділів і порожнього чи білого вікна.",
-      "en": "• When you change the app’s language or theme, the window switches in one step, without flashing other sections or going blank or white.",
-      "es": "• Al cambiar el idioma de la app o el tema, la ventana cambia de una vez, sin destellos de otras secciones ni pantallas vacías o blancas.",
-      "de": "• Beim Wechsel der Anzeigesprache oder des Designs erscheint die neue Ansicht in einem Schritt. Andere Bereiche blitzen nicht auf, und das Fenster wird weder leer noch weiß.",
-      "fr": "• Quand vous changez la langue ou le thème, la fenêtre change d’un seul coup, sans afficher brièvement d’autres rubriques ni devenir vide ou blanche.",
-      "it": "• Quando cambi la lingua dell’app o il tema, la finestra cambia in un solo passaggio, senza mostrare altre sezioni per un attimo né diventare vuota o bianca.",
-      "pt": "• Ao mudar a língua da aplicação ou o tema, a janela muda de uma só vez, sem mostrar por instantes outras secções nem ficar vazia ou branca.",
-      "pl": "• Po zmianie języka programu lub motywu okno od razu przybiera nowy wygląd, bez migania innych sekcji i bez pustego lub białego okna."
+      "ru": "• При смене темы строка заголовка меняет цвет вместе с окном.\n• При смене языка текст в строке заголовка меняется вместе со страницей.",
+      "uk": "• Під час зміни теми рядок заголовка змінює колір разом із вікном.\n• Під час зміни мови текст у рядку заголовка змінюється разом зі сторінкою.",
+      "en": "• When you change the theme, the title bar changes color along with the window.\n• When you change the language, the title bar text changes at the same time as the page.",
+      "es": "• Al cambiar el tema, la barra de título cambia de color al mismo tiempo que la ventana.\n• Al cambiar el idioma, el texto de la barra de título cambia al mismo tiempo que la página.",
+      "de": "• Beim Wechsel des Designs ändert sich die Farbe der Titelleiste zusammen mit dem Fenster.\n• Beim Sprachwechsel ändert sich der Text in der Titelleiste gleichzeitig mit der Seite.",
+      "fr": "• Quand vous changez de thème, la barre de titre change de couleur en même temps que la fenêtre.\n• Quand vous changez de langue, le texte de la barre de titre change en même temps que la page.",
+      "it": "• Quando cambi tema, la barra del titolo cambia colore insieme alla finestra.\n• Quando cambi lingua, il testo nella barra del titolo cambia insieme alla pagina.",
+      "pt": "• Ao mudar o tema, a barra de título muda de cor ao mesmo tempo que a janela.\n• Ao mudar a língua, o texto na barra de título muda ao mesmo tempo que a página.",
+      "pl": "• Po zmianie motywu pasek tytułu zmienia kolor razem z oknem.\n• Po zmianie języka tekst na pasku tytułu zmienia się razem ze stroną."
     },
-    "sha256": "3f98584428f80e5fe0768bf0da7340c0533cad756a420f4731b3d44a197d6755",
-    "bytes": 359665529,
+    "sha256": "c1f9dde83f9de9cc7f3bb7fd5c40c44e639134c860e2703862d8cfa07fe30c1d",
+    "bytes": 359665383,
     "unpacked_mb": 1012
   },
   "mac": {
