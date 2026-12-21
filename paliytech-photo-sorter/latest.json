@@ -2,32 +2,32 @@
   "schema": 1,
   "product": "PaliyTech Photo Sorter",
   "win": {
-    "version": "1.0.4",
-    "date": "2026-12-18",
-    "file": "PaliyTechPhotoSorter-v1.0.4-win64.zip",
-    "size_mb": 40,
-    "bytes": 41618334,
-    "sha256": "19ea555e5faf8fb3d7e19264a541c63913b5d1b215d6683492a9e85dbbb50c20",
-    "unpacked_mb": 91,
+    "version": "1.0.5",
+    "date": "2026-12-21",
+    "file": "PaliyTechPhotoSorter-v1.0.5-win64.zip",
+    "size_mb": 41,
+    "bytes": 42007653,
+    "sha256": "da8d26532c568557ff7b9c9755b7be9ecd1e1665a0e42d4bed1fb0418860afeb",
+    "unpacked_mb": 92,
     "notes": {
-      "ru": "Исправления.\n• macOS: меню программы и кнопка выбора папки — на языке окна.\n• После смены языка переключателем внизу слева выход больше не спрашивает о несохранённом «Оформлении».",
-      "uk": "Виправлення.\n• macOS: меню програми та кнопка вибору папки — мовою вікна.\n• Після зміни мови перемикачем унизу ліворуч вихід більше не питає про незбережене «Оформлення».",
-      "en": "Fixes.\n• macOS: the app menu and the folder picker button now use the window language.\n• After changing the language with the switcher at the bottom left, quitting no longer asks about unsaved Appearance settings."
+      "ru": "Новое и исправления.\n• Руководство пользователя открывается в браузере: оформленная страница на 9 языках — русском, украинском, английском, немецком, французском, итальянском, испанском, португальском и польском. Рядом с ним кнопка «Показать в Проводнике» (на Mac — «Показать в Finder»).\n• Если сервер активации или загрузок не отвечает, программа так и пишет — «сервер временно недоступен», а не просит проверить интернет.\n• Windows: окно активации целиком помещается на небольших экранах, даже с высокой панелью задач.",
+      "uk": "Нове та виправлення.\n• Посібник користувача відкривається в браузері: оформлена сторінка 9 мовами — українською, російською, англійською, німецькою, французькою, італійською, іспанською, португальською та польською. Поруч — кнопка «Показати у Провіднику» (на Mac — «Показати у Finder»).\n• Якщо сервер активації чи завантажень не відповідає, програма так і пише — «сервер тимчасово недоступний», а не просить перевірити інтернет.\n• Windows: вікно активації повністю вміщується на невеликих екранах, навіть із високою панеллю завдань.",
+      "en": "New and fixed.\n• The User Guide now opens in your browser as a formatted page in 9 languages: English, Ukrainian, Russian, German, French, Italian, Spanish, Portuguese and Polish. Next to it is a Show in File Explorer button (Show in Finder on a Mac).\n• If the activation or download server doesn't respond, the app now says the server is temporarily unavailable instead of asking you to check your internet connection.\n• Windows: the activation window now fits on small screens, even with a tall taskbar."
     }
   },
   "mac": {
-    "version": "1.0.4",
-    "date": "2026-12-18",
-    "file": "PaliyTech-Photo-Sorter-1.0.4-mac-x86_64.dmg",
+    "version": "1.0.5",
+    "date": "2026-12-21",
+    "file": "PaliyTech-Photo-Sorter-1.0.5-mac-x86_64.dmg",
     "size_mb": 40,
-    "bytes": 41201827,
-    "sha256": "e29c1601512db59896718795841a566c8dc71125f70286b9ba75b875dcec34ba",
-    "unpacked_mb": 96,
+    "bytes": 41552629,
+    "sha256": "d7014948daf76155353f2c9fed3bcdd576ab890d538c872edf42d57e1d5cc3ea",
+    "unpacked_mb": 97,
     "min_macos": "12.0",
     "notes": {
-      "ru": "Исправления.\n• macOS: меню программы и кнопка выбора папки — на языке окна.\n• После смены языка переключателем внизу слева выход больше не спрашивает о несохранённом «Оформлении».",
-      "uk": "Виправлення.\n• macOS: меню програми та кнопка вибору папки — мовою вікна.\n• Після зміни мови перемикачем унизу ліворуч вихід більше не питає про незбережене «Оформлення».",
-      "en": "Fixes.\n• macOS: the app menu and the folder picker button now use the window language.\n• After changing the language with the switcher at the bottom left, quitting no longer asks about unsaved Appearance settings."
+      "ru": "Новое и исправления.\n• Руководство пользователя открывается в браузере: оформленная страница на 9 языках — русском, украинском, английском, немецком, французском, итальянском, испанском, португальском и польском. Рядом с ним кнопка «Показать в Проводнике» (на Mac — «Показать в Finder»).\n• Если сервер активации или загрузок не отвечает, программа так и пишет — «сервер временно недоступен», а не просит проверить интернет.\n• Windows: окно активации целиком помещается на небольших экранах, даже с высокой панелью задач.",
+      "uk": "Нове та виправлення.\n• Посібник користувача відкривається в браузері: оформлена сторінка 9 мовами — українською, російською, англійською, німецькою, французькою, італійською, іспанською, португальською та польською. Поруч — кнопка «Показати у Провіднику» (на Mac — «Показати у Finder»).\n• Якщо сервер активації чи завантажень не відповідає, програма так і пише — «сервер тимчасово недоступний», а не просить перевірити інтернет.\n• Windows: вікно активації повністю вміщується на невеликих екранах, навіть із високою панеллю завдань.",
+      "en": "New and fixed.\n• The User Guide now opens in your browser as a formatted page in 9 languages: English, Ukrainian, Russian, German, French, Italian, Spanish, Portuguese and Polish. Next to it is a Show in File Explorer button (Show in Finder on a Mac).\n• If the activation or download server doesn't respond, the app now says the server is temporarily unavailable instead of asking you to check your internet connection.\n• Windows: the activation window now fits on small screens, even with a tall taskbar."
     }
   }
 }
