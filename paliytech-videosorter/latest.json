@@ -2,45 +2,45 @@
  "schema": 1,
  "product": "PaliyTech Video Sorter",
  "win": {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "date": "2026-12-21",
-  "file": "PaliyTechVideoSorter-Setup-1.0.3.exe",
-  "bytes": 50993198,
-  "sha256": "76c5cd2450cb57549d06ab2eb7ca1c4da86b8c442ee500683030051a03385a06",
+  "file": "PaliyTechVideoSorter-Setup-1.0.4.exe",
+  "bytes": 50993233,
+  "sha256": "3738ed033b90d3bd26c630f34a4c791cb644a60a3ee54dbebff7629de7095156",
   "unpacked_mb": 54,
   "size_mb": 49,
   "notes": {
-   "en": "If text doesn’t fit in a table cell, hover over it to see the full text in a tooltip. This lets you read long filenames and reasons in full in the Plan, History and other tables.",
-   "uk": "Якщо текст не вміщується в клітинці таблиці, наведіть на нього вказівник миші, щоб побачити повний текст у підказці. Так можна повністю прочитати довгі імена файлів і причини в плані, журналі та інших таблицях.",
-   "de": "Wenn Text nicht in eine Tabellenzelle passt, bewegen Sie den Mauszeiger darüber, um den vollständigen Text in einem Tooltip zu sehen. So können Sie lange Dateinamen und Gründe im Plan, im Verlauf und in anderen Tabellen vollständig lesen.",
-   "fr": "Si le texte ne tient pas dans une cellule du tableau, survolez-le avec la souris pour l’afficher en entier dans une infobulle. Vous pouvez ainsi lire en entier les noms de fichiers longs et les motifs dans le plan, l’historique et les autres tableaux.",
-   "es": "Si el texto no cabe en una celda de la tabla, sitúa el puntero del ratón sobre él para verlo completo en un cuadro emergente. Así puedes leer completos los nombres de archivo largos y los motivos en el plan, el historial y otras tablas.",
-   "it": "Se il testo non entra in una cella della tabella, passaci sopra con il puntatore del mouse per visualizzarlo per intero in un suggerimento. Così puoi leggere per intero i nomi di file lunghi e i motivi nel piano, nella cronologia e nelle altre tabelle.",
-   "pt": "Se o texto não couber em uma célula da tabela, passe o ponteiro do mouse sobre ele para ver o texto completo em uma dica. Assim, você pode ler na íntegra nomes longos de arquivos e motivos no plano, no histórico e em outras tabelas.",
-   "pl": "Jeśli tekst nie mieści się w komórce tabeli, najedź na niego kursorem myszy, aby zobaczyć pełny tekst w podpowiedzi. Dzięki temu możesz odczytać w całości długie nazwy plików i uzasadnienia w planie, historii i innych tabelach.",
-   "ru": "Если текст не помещается в ячейке таблицы, наведите на него указатель мыши, чтобы увидеть полный текст в подсказке. Так можно целиком прочитать длинные имена файлов и причины в плане, журнале и других таблицах."
+   "en": "The completion notification now appears only when the program window is minimized or you’re working in another program, so it no longer covers the corner of the window. Uninstalling the program also removes its notification entries from the Windows registry, and startup with a large catalog is a little faster.",
+   "uk": "Сповіщення про завершення роботи тепер з’являється лише тоді, коли вікно програми згорнуто або ви працюєте в іншій програмі, тож воно більше не закриває кут вікна. Під час видалення програма прибирає також свої записи про сповіщення з реєстру Windows, а запуск із великим каталогом став трохи швидшим.",
+   "de": "Die Benachrichtigung über eine abgeschlossene Aufgabe erscheint jetzt nur, wenn das Programmfenster minimiert ist oder Sie in einem anderen Programm arbeiten, und verdeckt so keine Fensterecke mehr. Bei der Deinstallation entfernt das Programm auch seine Benachrichtigungseinträge aus der Windows-Registrierung, und der Start mit einem großen Katalog geht etwas schneller.",
+   "fr": "La notification de fin de tâche s’affiche désormais uniquement si la fenêtre du programme est réduite ou si vous travaillez dans un autre programme, ce qui évite de masquer un coin de la fenêtre. Lors de sa désinstallation, le programme supprime aussi ses entrées de notification dans le registre Windows, et le démarrage avec un catalogue volumineux est un peu plus rapide.",
+   "es": "La notificación de fin de tarea ahora solo aparece si la ventana del programa está minimizada o si estás trabajando en otro programa, así que ya no tapa la esquina de la ventana. Al desinstalarse, el programa también elimina sus entradas de notificaciones del registro de Windows, y el inicio con un catálogo grande es un poco más rápido.",
+   "it": "La notifica di fine operazione ora compare solo se la finestra del programma è ridotta a icona o se stai lavorando in un altro programma, quindi non copre più l’angolo della finestra. Durante la disinstallazione il programma rimuove anche le proprie voci relative alle notifiche dal registro di Windows, e l’avvio con un catalogo di grandi dimensioni è un po’ più rapido.",
+   "pt": "A notificação de conclusão agora só aparece quando a janela do programa está minimizada ou quando você está trabalhando em outro programa, por isso ela não cobre mais o canto da janela. Ao ser desinstalado, o programa também remove suas entradas de notificação do registro do Windows, e a inicialização com um catálogo grande ficou um pouco mais rápida.",
+   "pl": "Powiadomienie o zakończeniu zadania pojawia się teraz tylko wtedy, gdy okno programu jest zminimalizowane lub pracujesz w innym programie, więc nie zasłania już rogu okna. Podczas odinstalowywania program usuwa też z rejestru systemu Windows swoje wpisy dotyczące powiadomień, a uruchamianie z dużym katalogiem jest nieco szybsze.",
+   "ru": "Уведомление о завершении работы теперь появляется только тогда, когда окно программы свёрнуто или вы работаете в другой программе, поэтому оно больше не закрывает угол окна. При удалении программа также убирает свои записи об уведомлениях из реестра Windows, а запуск с большим каталогом стал чуть быстрее."
   }
  },
  "mac": {
-  "version": "1.0.3",
-  "file": "PaliyTech-Video-Sorter-1.0.3-mac-x86_64.dmg",
-  "bytes": 45426171,
-  "sha256": "83f8e3231b3dab790b51973d1f1382cacf76bfa3ad6ed654bf78f02ba9b69648",
+  "version": "1.0.4",
+  "file": "PaliyTech-Video-Sorter-1.0.4-mac-x86_64.dmg",
+  "bytes": 45425694,
+  "sha256": "ba1d9d3ed2178c7c90629b231bd0f1b68e09966bcc9d9a94dc70ec9a3d523855",
   "unpacked_mb": 89,
   "size_mb": 43,
   "min_macos": "12.0",
   "date": "2026-12-21",
   "notes": {
-   "en": "If text doesn’t fit in a table cell, hover over it to see the full text in a tooltip. This lets you read long filenames and reasons in full in the Plan, History and other tables.",
-   "uk": "Якщо текст не вміщується в клітинці таблиці, наведіть на нього вказівник миші, щоб побачити повний текст у підказці. Так можна повністю прочитати довгі імена файлів і причини в плані, журналі та інших таблицях.",
-   "de": "Wenn Text nicht in eine Tabellenzelle passt, bewegen Sie den Mauszeiger darüber, um den vollständigen Text in einem Tooltip zu sehen. So können Sie lange Dateinamen und Gründe im Plan, im Verlauf und in anderen Tabellen vollständig lesen.",
-   "fr": "Si le texte ne tient pas dans une cellule du tableau, survolez-le avec la souris pour l’afficher en entier dans une infobulle. Vous pouvez ainsi lire en entier les noms de fichiers longs et les motifs dans le plan, l’historique et les autres tableaux.",
-   "es": "Si el texto no cabe en una celda de la tabla, sitúa el puntero del ratón sobre él para verlo completo en un cuadro emergente. Así puedes leer completos los nombres de archivo largos y los motivos en el plan, el historial y otras tablas.",
-   "it": "Se il testo non entra in una cella della tabella, passaci sopra con il puntatore del mouse per visualizzarlo per intero in un suggerimento. Così puoi leggere per intero i nomi di file lunghi e i motivi nel piano, nella cronologia e nelle altre tabelle.",
-   "pt": "Se o texto não couber em uma célula da tabela, passe o ponteiro do mouse sobre ele para ver o texto completo em uma dica. Assim, você pode ler na íntegra nomes longos de arquivos e motivos no plano, no histórico e em outras tabelas.",
-   "pl": "Jeśli tekst nie mieści się w komórce tabeli, najedź na niego kursorem myszy, aby zobaczyć pełny tekst w podpowiedzi. Dzięki temu możesz odczytać w całości długie nazwy plików i uzasadnienia w planie, historii i innych tabelach.",
-   "ru": "Если текст не помещается в ячейке таблицы, наведите на него указатель мыши, чтобы увидеть полный текст в подсказке. Так можно целиком прочитать длинные имена файлов и причины в плане, журнале и других таблицах."
+   "en": "Startup with a large catalog is a little faster.",
+   "uk": "Запуск із великим каталогом став трохи швидшим.",
+   "de": "Der Start mit einem großen Katalog geht etwas schneller.",
+   "fr": "Le démarrage avec un catalogue volumineux est un peu plus rapide.",
+   "es": "El inicio con un catálogo grande es un poco más rápido.",
+   "it": "L’avvio con un catalogo di grandi dimensioni è un po’ più rapido.",
+   "pt": "A inicialização com um catálogo grande ficou um pouco mais rápida.",
+   "pl": "Uruchamianie z dużym katalogiem jest nieco szybsze.",
+   "ru": "Запуск с большим каталогом стал чуть быстрее."
   }
  },
- "signature": "HTDSvWclhALEYkzXkV7BewPKnhwDobbk+I7Ag/hGJBp1r0YIx/LxrdDWZA+4RvurJTVPhFMJJc5OhC0Vd7qIBQ=="
+ "signature": "pSraGTHe7o/BDeX8Wrt9YOFxjQGPjG7NfYW/OKIeVTEb8rUqPeeA3cINMBVf4eNRUGJ6zwFVPYvsrm4ZlRhTDw=="
 }
