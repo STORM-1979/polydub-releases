@@ -2,32 +2,32 @@
   "schema": 1,
   "product": "PaliyTech Photo Sorter",
   "win": {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "date": "2026-12-21",
-    "file": "PaliyTechPhotoSorter-v1.0.5-win64.zip",
+    "file": "PaliyTechPhotoSorter-v1.0.6-win64.zip",
     "size_mb": 41,
-    "bytes": 42007653,
-    "sha256": "da8d26532c568557ff7b9c9755b7be9ecd1e1665a0e42d4bed1fb0418860afeb",
+    "bytes": 42012762,
+    "sha256": "dafe669692928fc9277e65f3d1f7b19e44174b014f98d8210e577d918be0d405",
     "unpacked_mb": 92,
     "notes": {
-      "ru": "Новое и исправления.\n• Руководство пользователя открывается в браузере: оформленная страница на 9 языках — русском, украинском, английском, немецком, французском, итальянском, испанском, португальском и польском. Рядом с ним кнопка «Показать в Проводнике» (на Mac — «Показать в Finder»).\n• Если сервер активации или загрузок не отвечает, программа так и пишет — «сервер временно недоступен», а не просит проверить интернет.\n• Windows: окно активации целиком помещается на небольших экранах, даже с высокой панелью задач.",
-      "uk": "Нове та виправлення.\n• Посібник користувача відкривається в браузері: оформлена сторінка 9 мовами — українською, російською, англійською, німецькою, французькою, італійською, іспанською, португальською та польською. Поруч — кнопка «Показати у Провіднику» (на Mac — «Показати у Finder»).\n• Якщо сервер активації чи завантажень не відповідає, програма так і пише — «сервер тимчасово недоступний», а не просить перевірити інтернет.\n• Windows: вікно активації повністю вміщується на невеликих екранах, навіть із високою панеллю завдань.",
-      "en": "New and fixed.\n• The User Guide now opens in your browser as a formatted page in 9 languages: English, Ukrainian, Russian, German, French, Italian, Spanish, Portuguese and Polish. Next to it is a Show in File Explorer button (Show in Finder on a Mac).\n• If the activation or download server doesn't respond, the app now says the server is temporarily unavailable instead of asking you to check your internet connection.\n• Windows: the activation window now fits on small screens, even with a tall taskbar."
+      "ru": "Исправления для небольших экранов.\n• Windows: главное окно целиком помещается над панелью задач — строка состояния и номер версии внизу больше не прячутся под ней. Так и на ноутбуках 1366×768, и с высокой панелью задач.\n• Окно активации подрастает, когда под полем кода появляется длинное сообщение, — без полосы прокрутки.",
+      "uk": "Виправлення для невеликих екранів.\n• Windows: головне вікно повністю вміщується над панеллю завдань — рядок стану та номер версії внизу більше не ховаються під нею. Так і на ноутбуках 1366×768, і з високою панеллю завдань.\n• Вікно активації підростає, коли під полем коду з'являється довге повідомлення, — без смуги прокручування.",
+      "en": "Fixes for small screens.\n• Windows: the main window now fits entirely above the taskbar, so the status bar and version number at the bottom are no longer hidden behind it — on 1366×768 laptops and with a tall taskbar alike.\n• The activation window grows when a long message appears under the code field, instead of showing a scroll bar."
     }
   },
   "mac": {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "date": "2026-12-21",
-    "file": "PaliyTech-Photo-Sorter-1.0.5-mac-x86_64.dmg",
+    "file": "PaliyTech-Photo-Sorter-1.0.6-mac-x86_64.dmg",
     "size_mb": 40,
-    "bytes": 41552629,
-    "sha256": "d7014948daf76155353f2c9fed3bcdd576ab890d538c872edf42d57e1d5cc3ea",
+    "bytes": 41331601,
+    "sha256": "10653d7809d809d567dee71beb36b32aa850b53f5ad6e8c3a289fa07a3a5d62a",
     "unpacked_mb": 97,
     "min_macos": "12.0",
     "notes": {
-      "ru": "Новое и исправления.\n• Руководство пользователя открывается в браузере: оформленная страница на 9 языках — русском, украинском, английском, немецком, французском, итальянском, испанском, португальском и польском. Рядом с ним кнопка «Показать в Проводнике» (на Mac — «Показать в Finder»).\n• Если сервер активации или загрузок не отвечает, программа так и пишет — «сервер временно недоступен», а не просит проверить интернет.\n• Windows: окно активации целиком помещается на небольших экранах, даже с высокой панелью задач.",
-      "uk": "Нове та виправлення.\n• Посібник користувача відкривається в браузері: оформлена сторінка 9 мовами — українською, російською, англійською, німецькою, французькою, італійською, іспанською, португальською та польською. Поруч — кнопка «Показати у Провіднику» (на Mac — «Показати у Finder»).\n• Якщо сервер активації чи завантажень не відповідає, програма так і пише — «сервер тимчасово недоступний», а не просить перевірити інтернет.\n• Windows: вікно активації повністю вміщується на невеликих екранах, навіть із високою панеллю завдань.",
-      "en": "New and fixed.\n• The User Guide now opens in your browser as a formatted page in 9 languages: English, Ukrainian, Russian, German, French, Italian, Spanish, Portuguese and Polish. Next to it is a Show in File Explorer button (Show in Finder on a Mac).\n• If the activation or download server doesn't respond, the app now says the server is temporarily unavailable instead of asking you to check your internet connection.\n• Windows: the activation window now fits on small screens, even with a tall taskbar."
+      "ru": "Исправления для небольших экранов.\n• Windows: главное окно целиком помещается над панелью задач — строка состояния и номер версии внизу больше не прячутся под ней. Так и на ноутбуках 1366×768, и с высокой панелью задач.\n• Окно активации подрастает, когда под полем кода появляется длинное сообщение, — без полосы прокрутки.",
+      "uk": "Виправлення для невеликих екранів.\n• Windows: головне вікно повністю вміщується над панеллю завдань — рядок стану та номер версії внизу більше не ховаються під нею. Так і на ноутбуках 1366×768, і з високою панеллю завдань.\n• Вікно активації підростає, коли під полем коду з'являється довге повідомлення, — без смуги прокручування.",
+      "en": "Fixes for small screens.\n• Windows: the main window now fits entirely above the taskbar, so the status bar and version number at the bottom are no longer hidden behind it — on 1366×768 laptops and with a tall taskbar alike.\n• The activation window grows when a long message appears under the code field, instead of showing a scroll bar."
     }
   }
 }
