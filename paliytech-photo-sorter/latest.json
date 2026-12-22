@@ -2,32 +2,32 @@
   "schema": 1,
   "product": "PaliyTech Photo Sorter",
   "win": {
-    "version": "1.0.6",
-    "date": "2026-12-21",
-    "file": "PaliyTechPhotoSorter-v1.0.6-win64.zip",
+    "version": "1.0.7",
+    "date": "2026-12-22",
+    "file": "PaliyTechPhotoSorter-v1.0.7-win64.zip",
     "size_mb": 41,
-    "bytes": 42012762,
-    "sha256": "dafe669692928fc9277e65f3d1f7b19e44174b014f98d8210e577d918be0d405",
+    "bytes": 42126525,
+    "sha256": "709b16c9258dbf2e6f427c57a82e04538313e7983838c3d963a8be1fee19429c",
     "unpacked_mb": 92,
     "notes": {
-      "ru": "Исправления для небольших экранов.\n• Windows: главное окно целиком помещается над панелью задач — строка состояния и номер версии внизу больше не прячутся под ней. Так и на ноутбуках 1366×768, и с высокой панелью задач.\n• Окно активации подрастает, когда под полем кода появляется длинное сообщение, — без полосы прокрутки.",
-      "uk": "Виправлення для невеликих екранів.\n• Windows: головне вікно повністю вміщується над панеллю завдань — рядок стану та номер версії внизу більше не ховаються під нею. Так і на ноутбуках 1366×768, і з високою панеллю завдань.\n• Вікно активації підростає, коли під полем коду з'являється довге повідомлення, — без смуги прокручування.",
-      "en": "Fixes for small screens.\n• Windows: the main window now fits entirely above the taskbar, so the status bar and version number at the bottom are no longer hidden behind it — on 1366×768 laptops and with a tall taskbar alike.\n• The activation window grows when a long message appears under the code field, instead of showing a scroll bar."
+      "ru": "Новый значок программы.\n• На панели задач Windows и в Dock на Mac — тот же робот, но чёткий и яркий. Раньше он был мутным.\n• В окнах программы робот прежний, в уведомлениях Windows — тоже.\n• Windows: значок в заголовке окна тоже стал чётче.\n• Mac: робот теперь стоит на светлой плитке, как принято у программ macOS.",
+      "uk": "Новий значок програми.\n• На панелі завдань Windows і в Dock на Mac — той самий робот, але чіткий і яскравий. Раніше він був розмитим.\n• У вікнах програми робот такий самий, як був, у сповіщеннях Windows — теж.\n• Windows: значок у заголовку вікна теж став чіткішим.\n• Mac: робот тепер стоїть на світлій плитці, як заведено у програм macOS.",
+      "en": "A new app icon.\n• The robot on the Windows taskbar and in the Mac Dock is now sharp and bright. It used to look blurry.\n• The robot in the app's windows and in Windows notifications is unchanged.\n• Windows: the icon in the window title bar is sharper too.\n• Mac: the robot now sits on a light tile, as macOS app icons usually do."
     }
   },
   "mac": {
-    "version": "1.0.6",
-    "date": "2026-12-21",
-    "file": "PaliyTech-Photo-Sorter-1.0.6-mac-x86_64.dmg",
+    "version": "1.0.7",
+    "date": "2026-12-22",
+    "file": "PaliyTech-Photo-Sorter-1.0.7-mac-x86_64.dmg",
     "size_mb": 40,
-    "bytes": 41331601,
-    "sha256": "10653d7809d809d567dee71beb36b32aa850b53f5ad6e8c3a289fa07a3a5d62a",
-    "unpacked_mb": 97,
+    "bytes": 41125501,
+    "sha256": "2f451947d5bb3676afbda96b4096e1a902db17e174f460da136c0bc358462268",
+    "unpacked_mb": 96,
     "min_macos": "12.0",
     "notes": {
-      "ru": "Исправления для небольших экранов.\n• Windows: главное окно целиком помещается над панелью задач — строка состояния и номер версии внизу больше не прячутся под ней. Так и на ноутбуках 1366×768, и с высокой панелью задач.\n• Окно активации подрастает, когда под полем кода появляется длинное сообщение, — без полосы прокрутки.",
-      "uk": "Виправлення для невеликих екранів.\n• Windows: головне вікно повністю вміщується над панеллю завдань — рядок стану та номер версії внизу більше не ховаються під нею. Так і на ноутбуках 1366×768, і з високою панеллю завдань.\n• Вікно активації підростає, коли під полем коду з'являється довге повідомлення, — без смуги прокручування.",
-      "en": "Fixes for small screens.\n• Windows: the main window now fits entirely above the taskbar, so the status bar and version number at the bottom are no longer hidden behind it — on 1366×768 laptops and with a tall taskbar alike.\n• The activation window grows when a long message appears under the code field, instead of showing a scroll bar."
+      "ru": "Новый значок программы.\n• На панели задач Windows и в Dock на Mac — тот же робот, но чёткий и яркий. Раньше он был мутным.\n• В окнах программы робот прежний, в уведомлениях Windows — тоже.\n• Windows: значок в заголовке окна тоже стал чётче.\n• Mac: робот теперь стоит на светлой плитке, как принято у программ macOS.",
+      "uk": "Новий значок програми.\n• На панелі завдань Windows і в Dock на Mac — той самий робот, але чіткий і яскравий. Раніше він був розмитим.\n• У вікнах програми робот такий самий, як був, у сповіщеннях Windows — теж.\n• Windows: значок у заголовку вікна теж став чіткішим.\n• Mac: робот тепер стоїть на світлій плитці, як заведено у програм macOS.",
+      "en": "A new app icon.\n• The robot on the Windows taskbar and in the Mac Dock is now sharp and bright. It used to look blurry.\n• The robot in the app's windows and in Windows notifications is unchanged.\n• Windows: the icon in the window title bar is sharper too.\n• Mac: the robot now sits on a light tile, as macOS app icons usually do."
     }
   }
 }
