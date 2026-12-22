@@ -2,23 +2,23 @@
   "schema": 1,
   "product": "PaliyTech Dubbing",
   "win": {
-    "version": "1.0.18",
-    "date": "2026-12-14",
-    "file": "PaliyTechDubbing-v1.0.18-win64.zip",
-    "size_mb": 2664,
+    "version": "1.0.19",
+    "date": "2026-12-22",
+    "file": "PaliyTechDubbing-v1.0.19-win64.zip",
+    "size_mb": 2665,
     "notes": {
-      "ru": "• Бережное скачивание с YouTube подстраивается само: если YouTube начинает отказывать, программа делает перерывы чаще, а через сутки без отказов возвращается к обычному темпу.",
-      "uk": "• Дбайливе завантаження з YouTube підлаштовується саме: якщо YouTube починає відмовляти, програма робить перерви частіше, а через добу без відмов повертається до звичайного темпу.",
-      "en": "• Gentle YouTube downloads now adjust on their own: if YouTube starts refusing, the program takes breaks more often, and after a day without refusals it returns to the normal pace.",
-      "de": "• Schonende YouTube-Downloads passen sich jetzt selbst an: Wenn YouTube Anfragen ablehnt, macht das Programm häufiger Pausen und kehrt nach einem Tag ohne Ablehnungen zum normalen Tempo zurück.",
-      "fr": "• Le téléchargement prudent depuis YouTube s’adapte désormais tout seul : si YouTube commence à refuser, le programme fait des pauses plus souvent, puis revient au rythme normal après une journée sans refus.",
-      "es": "• La descarga cuidadosa de YouTube ahora se ajusta sola: si YouTube empieza a rechazar, el programa hace pausas con más frecuencia y, tras un día sin rechazos, vuelve al ritmo normal.",
-      "it": "• Il download delicato da YouTube ora si adatta da solo: se YouTube inizia a rifiutare, il programma fa pause più spesso e, dopo un giorno senza rifiuti, torna al ritmo normale.",
-      "pt": "• O download cuidadoso do YouTube agora se ajusta sozinho: se o YouTube começar a recusar, o programa faz pausas com mais frequência e, após um dia sem recusas, volta ao ritmo normal.",
-      "pl": "• Ostrożne pobieranie z YouTube dostosowuje się samo: gdy YouTube zaczyna odmawiać, program częściej robi przerwy, a po dobie bez odmów wraca do zwykłego tempa."
+      "ru": "• Если у вас есть ключ Gemini, видео теперь переводит Gemini — он точнее встроенного переводчика. Встроенный остаётся запасным, а выбрать его всегда можно кнопкой «Локально».\n• Уведомление Windows о готовом видео приходит, только когда окно программы свёрнуто, и больше не закрывает кнопки.\n• YouTube: ролики с несколькими звуковыми дорожками скачиваются надёжнее.\n• Онлайн-озвучка: Microsoft убрала один из женских голосов. Теперь по-русски говорит Эмма, а в девяти других языках — Ава.\n• Новый чёткий значок на панели задач.",
+      "uk": "• Якщо у вас є ключ Gemini, відео тепер перекладає Gemini — він точніший за вбудований перекладач. Вбудований лишається запасним, а вибрати його завжди можна кнопкою «Локально».\n• Сповіщення Windows про готове відео приходить, лише коли вікно програми згорнуте, і більше не закриває кнопки.\n• YouTube: ролики з кількома звуковими доріжками завантажуються надійніше.\n• Онлайн-озвучення: Microsoft прибрала один із жіночих голосів. Тепер російською говорить Емма, а ще дев’ятьма мовами — Ава.\n• Новий чіткий значок на панелі завдань.",
+      "en": "• If you have a Gemini key, videos are now translated by Gemini — it is more accurate than the built-in translator. The built-in one stays as a backup, and you can always pick it with the “Local” button.\n• The Windows notification about a finished video appears only when the program window is minimized, so it no longer covers the buttons.\n• YouTube: videos with several audio tracks download more reliably.\n• Online voices: Microsoft withdrew one of the female voices. Russian is now spoken by Emma, and nine other languages by Ava.\n• A new, crisp taskbar icon.",
+      "de": "• Wenn Sie einen Gemini-Schlüssel haben, übersetzt jetzt Gemini die Videos — genauer als der integrierte Übersetzer. Der integrierte bleibt als Reserve, und Sie können ihn jederzeit mit der Schaltfläche „Lokal“ wählen.\n• Die Windows-Benachrichtigung über ein fertiges Video erscheint nur noch, wenn das Programmfenster minimiert ist, und verdeckt keine Schaltflächen mehr.\n• YouTube: Videos mit mehreren Tonspuren werden zuverlässiger heruntergeladen.\n• Online-Stimmen: Microsoft hat eine der Frauenstimmen eingestellt. Russisch spricht jetzt Emma, neun weitere Sprachen spricht Ava.\n• Neues, scharfes Symbol in der Taskleiste.",
+      "fr": "• Si vous avez une clé Gemini, les vidéos sont désormais traduites par Gemini, plus précis que le traducteur intégré. Celui-ci reste en secours, et vous pouvez toujours le choisir avec le bouton « Local ».\n• La notification Windows d’une vidéo terminée n’apparaît que lorsque la fenêtre du programme est réduite et ne cache plus les boutons.\n• YouTube : les vidéos avec plusieurs pistes audio se téléchargent de façon plus fiable.\n• Voix en ligne : Microsoft a retiré l’une des voix féminines. Le russe est désormais lu par Emma et neuf autres langues par Ava.\n• Nouvelle icône nette dans la barre des tâches.",
+      "es": "• Si tiene una clave de Gemini, los vídeos ahora los traduce Gemini, que es más preciso que el traductor integrado. El integrado queda como reserva y siempre puede elegirlo con el botón «Local».\n• La notificación de Windows de un vídeo terminado solo aparece cuando la ventana del programa está minimizada y ya no tapa los botones.\n• YouTube: los vídeos con varias pistas de audio se descargan de forma más fiable.\n• Voces en línea: Microsoft retiró una de las voces femeninas. Ahora el ruso lo lee Emma y otros nueve idiomas, Ava.\n• Nuevo icono nítido en la barra de tareas.",
+      "it": "• Se hai una chiave Gemini, ora i video li traduce Gemini, più preciso del traduttore integrato. Quello integrato resta di riserva e puoi sempre sceglierlo con il pulsante «Locale».\n• La notifica di Windows per un video pronto compare solo quando la finestra del programma è ridotta a icona e non copre più i pulsanti.\n• YouTube: i video con più tracce audio si scaricano in modo più affidabile.\n• Voci online: Microsoft ha ritirato una delle voci femminili. Ora il russo è letto da Emma e altre nove lingue da Ava.\n• Nuova icona nitida nella barra delle applicazioni.",
+      "pt": "• Se você tem uma chave do Gemini, os vídeos agora são traduzidos pelo Gemini, mais preciso que o tradutor integrado. O integrado fica como reserva, e você sempre pode escolhê-lo com o botão “Local”.\n• A notificação do Windows sobre um vídeo pronto só aparece quando a janela do programa está minimizada e não cobre mais os botões.\n• YouTube: vídeos com várias faixas de áudio são baixados de forma mais confiável.\n• Vozes on-line: a Microsoft retirou uma das vozes femininas. Agora o russo é lido pela Emma e outros nove idiomas, pela Ava.\n• Novo ícone nítido na barra de tarefas.",
+      "pl": "• Jeśli masz klucz Gemini, filmy tłumaczy teraz Gemini — dokładniej niż wbudowany tłumacz. Wbudowany zostaje jako zapasowy, a wybrać go można zawsze przyciskiem „Lokalnie”.\n• Powiadomienie Windows o gotowym filmie pojawia się tylko, gdy okno programu jest zminimalizowane, i nie zasłania już przycisków.\n• YouTube: filmy z kilkoma ścieżkami dźwiękowymi pobierają się niezawodniej.\n• Głosy online: Microsoft wycofał jeden z głosów żeńskich. Po rosyjsku mówi teraz Emma, a w dziewięciu innych językach — Ava.\n• Nowa, ostra ikona na pasku zadań."
     },
-    "sha256": "3e1c93a17d00aab3ac6549d8e0bf7ce2fb8b12bc9036597521d6ff4f7a88f8f7",
-    "bytes": 2794132264,
+    "sha256": "44b4d000de611478bfe5a019c6b3caf29c0998866ac2c74ea99dc24efa63e306",
+    "bytes": 2794250296,
     "unpacked_mb": 4187
   },
   "mac": {
