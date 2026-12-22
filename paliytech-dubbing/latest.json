@@ -22,23 +22,23 @@
     "unpacked_mb": 4187
   },
   "mac": {
-    "version": "1.0.18",
-    "date": "2026-12-14",
-    "file": "PaliyTech-Dubbing-1.0.18-mac-x86_64.dmg",
-    "size_mb": 1545,
+    "version": "1.0.19",
+    "date": "2026-12-23",
+    "file": "PaliyTech-Dubbing-1.0.19-mac-x86_64.dmg",
+    "size_mb": 1546,
     "notes": {
-      "ru": "• Бережное скачивание с YouTube подстраивается само: если YouTube начинает отказывать, программа делает перерывы чаще, а через сутки без отказов возвращается к обычному темпу.\n• Программа больше не закрывается, если щёлкнуть по её значку в Dock после окна соглашения или активации.",
-      "uk": "• Дбайливе завантаження з YouTube підлаштовується саме: якщо YouTube починає відмовляти, програма робить перерви частіше, а через добу без відмов повертається до звичайного темпу.\n• Програма більше не закривається, якщо клацнути її значок у Dock після вікна угоди або активації.",
-      "en": "• Gentle YouTube downloads now adjust on their own: if YouTube starts refusing, the program takes breaks more often, and after a day without refusals it returns to the normal pace.\n• The program no longer closes if you click its Dock icon after the license agreement or activation window.",
-      "de": "• Schonende YouTube-Downloads passen sich jetzt selbst an: Wenn YouTube Anfragen ablehnt, macht das Programm häufiger Pausen und kehrt nach einem Tag ohne Ablehnungen zum normalen Tempo zurück.\n• Das Programm schließt sich nicht mehr, wenn Sie nach dem Fenster der Lizenzvereinbarung oder der Aktivierung auf sein Symbol im Dock klicken.",
-      "fr": "• Le téléchargement prudent depuis YouTube s’adapte désormais tout seul : si YouTube commence à refuser, le programme fait des pauses plus souvent, puis revient au rythme normal après une journée sans refus.\n• Le programme ne se ferme plus si vous cliquez sur son icône dans le Dock après la fenêtre du contrat de licence ou d’activation.",
-      "es": "• La descarga cuidadosa de YouTube ahora se ajusta sola: si YouTube empieza a rechazar, el programa hace pausas con más frecuencia y, tras un día sin rechazos, vuelve al ritmo normal.\n• El programa ya no se cierra si hace clic en su icono del Dock después de la ventana del acuerdo de licencia o de activación.",
-      "it": "• Il download delicato da YouTube ora si adatta da solo: se YouTube inizia a rifiutare, il programma fa pause più spesso e, dopo un giorno senza rifiuti, torna al ritmo normale.\n• Il programma non si chiude più se fai clic sulla sua icona nel Dock dopo la finestra del contratto di licenza o di attivazione.",
-      "pt": "• O download cuidadoso do YouTube agora se ajusta sozinho: se o YouTube começar a recusar, o programa faz pausas com mais frequência e, após um dia sem recusas, volta ao ritmo normal.\n• O programa não fecha mais se você clicar no ícone dele no Dock depois da janela do contrato de licença ou de ativação.",
-      "pl": "• Ostrożne pobieranie z YouTube dostosowuje się samo: gdy YouTube zaczyna odmawiać, program częściej robi przerwy, a po dobie bez odmów wraca do zwykłego tempa.\n• Program nie zamyka się już po kliknięciu jego ikony w Docku po oknie umowy licencyjnej lub aktywacji."
+      "ru": "• Если у вас есть ключ Gemini, видео теперь переводит Gemini — он точнее встроенного переводчика. Встроенный остаётся запасным, а выбрать его всегда можно кнопкой «Локально».\n• YouTube: ролики с несколькими звуковыми дорожками скачиваются надёжнее.\n• Онлайн-озвучка: Microsoft убрала один из женских голосов. Теперь по-русски говорит Эмма, а в девяти других языках — Ава.\n• Новый чёткий значок в Dock.",
+      "uk": "• Якщо у вас є ключ Gemini, відео тепер перекладає Gemini — він точніший за вбудований перекладач. Вбудований лишається запасним, а вибрати його завжди можна кнопкою «Локально».\n• YouTube: ролики з кількома звуковими доріжками завантажуються надійніше.\n• Онлайн-озвучення: Microsoft прибрала один із жіночих голосів. Тепер російською говорить Емма, а ще дев’ятьма мовами — Ава.\n• Новий чіткий значок у Dock.",
+      "en": "• If you have a Gemini key, videos are now translated by Gemini — it is more accurate than the built-in translator. The built-in one stays as a backup, and you can always pick it with the “Local” button.\n• YouTube: videos with several audio tracks download more reliably.\n• Online voices: Microsoft withdrew one of the female voices. Russian is now spoken by Emma, and nine other languages by Ava.\n• A new, crisp Dock icon.",
+      "de": "• Wenn Sie einen Gemini-Schlüssel haben, übersetzt jetzt Gemini die Videos — genauer als der integrierte Übersetzer. Der integrierte bleibt als Reserve, und Sie können ihn jederzeit mit der Schaltfläche „Lokal“ wählen.\n• YouTube: Videos mit mehreren Tonspuren werden zuverlässiger heruntergeladen.\n• Online-Stimmen: Microsoft hat eine der Frauenstimmen eingestellt. Russisch spricht jetzt Emma, neun weitere Sprachen spricht Ava.\n• Neues, scharfes Symbol im Dock.",
+      "fr": "• Si vous avez une clé Gemini, les vidéos sont désormais traduites par Gemini, plus précis que le traducteur intégré. Celui-ci reste en secours, et vous pouvez toujours le choisir avec le bouton « Local ».\n• YouTube : les vidéos avec plusieurs pistes audio se téléchargent de façon plus fiable.\n• Voix en ligne : Microsoft a retiré l’une des voix féminines. Le russe est désormais lu par Emma et neuf autres langues par Ava.\n• Nouvelle icône nette dans le Dock.",
+      "es": "• Si tiene una clave de Gemini, los vídeos ahora los traduce Gemini, que es más preciso que el traductor integrado. El integrado queda como reserva y siempre puede elegirlo con el botón «Local».\n• YouTube: los vídeos con varias pistas de audio se descargan de forma más fiable.\n• Voces en línea: Microsoft retiró una de las voces femeninas. Ahora el ruso lo lee Emma y otros nueve idiomas, Ava.\n• Nuevo icono nítido en el Dock.",
+      "it": "• Se hai una chiave Gemini, ora i video li traduce Gemini, più preciso del traduttore integrato. Quello integrato resta di riserva e puoi sempre sceglierlo con il pulsante «Locale».\n• YouTube: i video con più tracce audio si scaricano in modo più affidabile.\n• Voci online: Microsoft ha ritirato una delle voci femminili. Ora il russo è letto da Emma e altre nove lingue da Ava.\n• Nuova icona nitida nel Dock.",
+      "pt": "• Se você tem uma chave do Gemini, os vídeos agora são traduzidos pelo Gemini, mais preciso que o tradutor integrado. O integrado fica como reserva, e você sempre pode escolhê-lo com o botão “Local”.\n• YouTube: vídeos com várias faixas de áudio são baixados de forma mais confiável.\n• Vozes on-line: a Microsoft retirou uma das vozes femininas. Agora o russo é lido pela Emma e outros nove idiomas, pela Ava.\n• Novo ícone nítido no Dock.",
+      "pl": "• Jeśli masz klucz Gemini, filmy tłumaczy teraz Gemini — dokładniej niż wbudowany tłumacz. Wbudowany zostaje jako zapasowy, a wybrać go można zawsze przyciskiem „Lokalnie”.\n• YouTube: filmy z kilkoma ścieżkami dźwiękowymi pobierają się niezawodniej.\n• Głosy online: Microsoft wycofał jeden z głosów żeńskich. Po rosyjsku mówi teraz Emma, a w dziewięciu innych językach — Ava.\n• Nowa, ostra ikona w Docku."
     },
-    "sha256": "47ebb970437921c4ad7da7e3d923305411068cfaa47d0cf23519d950994a186c",
-    "bytes": 1620482109,
-    "unpacked_mb": 2794
+    "sha256": "9a5eeb591b7e4838aff06d18b25170d4deda8c8e5708f37dc6767371afe54f0e",
+    "bytes": 1620972240,
+    "unpacked_mb": 2811
   }
 }
