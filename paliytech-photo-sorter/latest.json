@@ -2,32 +2,32 @@
   "schema": 1,
   "product": "PaliyTech Photo Sorter",
   "win": {
-    "version": "1.0.8",
+    "version": "1.0.9",
     "date": "2026-12-25",
-    "file": "PaliyTechPhotoSorter-v1.0.8-win64.zip",
+    "file": "PaliyTechPhotoSorter-v1.0.9-win64.zip",
     "size_mb": 41,
-    "bytes": 42140123,
-    "sha256": "fc446ba234cc282cac45597c1ebc19ff3cf295a68d2c06cac95a44c4510bd3ff",
+    "bytes": 42150562,
+    "sha256": "84fb44e3462fc46dd3ea8d00d1943199962d5c4b33ae27e627f6832250ee6878",
     "unpacked_mb": 92,
     "notes": {
-      "ru": "Уведомление о конце работы больше не мешает.\n• Оно приходит, только когда окно программы свёрнуто или вы работаете в другой программе. Раньше оно появлялось всегда и закрывало угол окна.\n• Двойной щелчок по списку больше не запустит программу, которая притворяется фото.\n• Отмена надёжнее: сортировку можно вернуть и после внезапного отключения света, и если часть файлов была занята.\n• Windows: файл или папка со служебным именем вроде aux.jpg больше не останавливает поиск фото и сортировку.\n• Windows: уведомления теперь приходят и тогда, когда в имени папки программы есть знак ’, например O’Brien.",
-      "uk": "Сповіщення про завершення роботи більше не заважає.\n• Воно надходить, лише коли вікно програми згорнуто або ви працюєте в іншій програмі. Раніше воно з’являлося завжди й закривало кут вікна.\n• Подвійне клацання у списку більше не запустить програму, яка вдає із себе фото.\n• Скасування надійніше: сортування можна скасувати навіть після раптового вимкнення світла або якщо деякі файли були зайняті.\n• Windows: файл або папка зі службовим іменем на кшталт aux.jpg більше не зупиняє пошук фото та сортування.\n• Windows: сповіщення тепер надходять і тоді, коли в назві папки програми є знак ’, наприклад O’Brien.",
-      "en": "The “task finished” notification no longer gets in your way.\n• It appears only when the app window is minimized or you're working in another app. It used to appear every time and cover a corner of the window.\n• Double-clicking a file in a list can no longer run a program disguised as a photo.\n• Undo is more reliable: you can undo sorting even after a sudden power outage or if some files were in use.\n• Windows: a file or folder with a reserved system name, such as aux.jpg, no longer stops scanning or sorting.\n• Windows: notifications now also appear when the app's folder name contains the ’ character, as in O’Brien."
+      "ru": "• У программы свой значок — фиолетовый робот с картинкой в глазах: её легко отличить от других программ PaliyTech.",
+      "uk": "• У програми свій значок — фіолетовий робот із картинкою в очах: її легко відрізнити від інших програм PaliyTech.",
+      "en": "• The app now has its own icon, a purple robot with a picture in its eyes, so it's easy to tell apart from other PaliyTech apps."
     }
   },
   "mac": {
-    "version": "1.0.8",
+    "version": "1.0.9",
     "date": "2026-12-25",
-    "file": "PaliyTech-Photo-Sorter-1.0.8-mac-x86_64.dmg",
+    "file": "PaliyTech-Photo-Sorter-1.0.9-mac-x86_64.dmg",
     "size_mb": 40,
-    "bytes": 41137551,
-    "sha256": "5f91e86f3c8570785ad1c28a0c2e0a888498492de65fd153c9a6e87d96c2d0f2",
+    "bytes": 41142617,
+    "sha256": "f5c0de1bb398a6fb100a0f1ae87d0a9e7983bc974d1cdb15cb501cc2eea3d753",
     "unpacked_mb": 96,
     "min_macos": "12.0",
     "notes": {
-      "ru": "Уведомление о конце работы больше не мешает.\n• Оно приходит, только когда окно программы свёрнуто или вы работаете в другой программе. Раньше оно появлялось всегда и закрывало угол окна.\n• Двойной щелчок по списку больше не запустит программу, которая притворяется фото.\n• Отмена надёжнее: сортировку можно вернуть и после внезапного отключения света, и если часть файлов была занята.\n• Windows: файл или папка со служебным именем вроде aux.jpg больше не останавливает поиск фото и сортировку.\n• Windows: уведомления теперь приходят и тогда, когда в имени папки программы есть знак ’, например O’Brien.",
-      "uk": "Сповіщення про завершення роботи більше не заважає.\n• Воно надходить, лише коли вікно програми згорнуто або ви працюєте в іншій програмі. Раніше воно з’являлося завжди й закривало кут вікна.\n• Подвійне клацання у списку більше не запустить програму, яка вдає із себе фото.\n• Скасування надійніше: сортування можна скасувати навіть після раптового вимкнення світла або якщо деякі файли були зайняті.\n• Windows: файл або папка зі службовим іменем на кшталт aux.jpg більше не зупиняє пошук фото та сортування.\n• Windows: сповіщення тепер надходять і тоді, коли в назві папки програми є знак ’, наприклад O’Brien.",
-      "en": "The “task finished” notification no longer gets in your way.\n• It appears only when the app window is minimized or you're working in another app. It used to appear every time and cover a corner of the window.\n• Double-clicking a file in a list can no longer run a program disguised as a photo.\n• Undo is more reliable: you can undo sorting even after a sudden power outage or if some files were in use.\n• Windows: a file or folder with a reserved system name, such as aux.jpg, no longer stops scanning or sorting.\n• Windows: notifications now also appear when the app's folder name contains the ’ character, as in O’Brien."
+      "ru": "• У программы свой значок — фиолетовый робот с картинкой в глазах: её легко отличить от других программ PaliyTech.",
+      "uk": "• У програми свій значок — фіолетовий робот із картинкою в очах: її легко відрізнити від інших програм PaliyTech.",
+      "en": "• The app now has its own icon, a purple robot with a picture in its eyes, so it's easy to tell apart from other PaliyTech apps."
     }
   }
 }
