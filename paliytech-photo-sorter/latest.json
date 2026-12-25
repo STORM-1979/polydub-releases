@@ -2,32 +2,32 @@
   "schema": 1,
   "product": "PaliyTech Photo Sorter",
   "win": {
-    "version": "1.0.7",
-    "date": "2026-12-22",
-    "file": "PaliyTechPhotoSorter-v1.0.7-win64.zip",
+    "version": "1.0.8",
+    "date": "2026-12-25",
+    "file": "PaliyTechPhotoSorter-v1.0.8-win64.zip",
     "size_mb": 41,
-    "bytes": 42126525,
-    "sha256": "709b16c9258dbf2e6f427c57a82e04538313e7983838c3d963a8be1fee19429c",
+    "bytes": 42140123,
+    "sha256": "fc446ba234cc282cac45597c1ebc19ff3cf295a68d2c06cac95a44c4510bd3ff",
     "unpacked_mb": 92,
     "notes": {
-      "ru": "Новый значок программы.\n• На панели задач Windows и в Dock на Mac — тот же робот, но чёткий и яркий. Раньше он был мутным.\n• В окнах программы робот прежний, в уведомлениях Windows — тоже.\n• Windows: значок в заголовке окна тоже стал чётче.\n• Mac: робот теперь стоит на светлой плитке, как принято у программ macOS.",
-      "uk": "Новий значок програми.\n• На панелі завдань Windows і в Dock на Mac — той самий робот, але чіткий і яскравий. Раніше він був розмитим.\n• У вікнах програми робот такий самий, як був, у сповіщеннях Windows — теж.\n• Windows: значок у заголовку вікна теж став чіткішим.\n• Mac: робот тепер стоїть на світлій плитці, як заведено у програм macOS.",
-      "en": "A new app icon.\n• The robot on the Windows taskbar and in the Mac Dock is now sharp and bright. It used to look blurry.\n• The robot in the app's windows and in Windows notifications is unchanged.\n• Windows: the icon in the window title bar is sharper too.\n• Mac: the robot now sits on a light tile, as macOS app icons usually do."
+      "ru": "Уведомление о конце работы больше не мешает.\n• Оно приходит, только когда окно программы свёрнуто или вы работаете в другой программе. Раньше оно появлялось всегда и закрывало угол окна.\n• Двойной щелчок по списку больше не запустит программу, которая притворяется фото.\n• Отмена надёжнее: сортировку можно вернуть и после внезапного отключения света, и если часть файлов была занята.\n• Windows: файл или папка со служебным именем вроде aux.jpg больше не останавливает поиск фото и сортировку.\n• Windows: уведомления теперь приходят и тогда, когда в имени папки программы есть знак ’, например O’Brien.",
+      "uk": "Сповіщення про завершення роботи більше не заважає.\n• Воно надходить, лише коли вікно програми згорнуто або ви працюєте в іншій програмі. Раніше воно з’являлося завжди й закривало кут вікна.\n• Подвійне клацання у списку більше не запустить програму, яка вдає із себе фото.\n• Скасування надійніше: сортування можна скасувати навіть після раптового вимкнення світла або якщо деякі файли були зайняті.\n• Windows: файл або папка зі службовим іменем на кшталт aux.jpg більше не зупиняє пошук фото та сортування.\n• Windows: сповіщення тепер надходять і тоді, коли в назві папки програми є знак ’, наприклад O’Brien.",
+      "en": "The “task finished” notification no longer gets in your way.\n• It appears only when the app window is minimized or you're working in another app. It used to appear every time and cover a corner of the window.\n• Double-clicking a file in a list can no longer run a program disguised as a photo.\n• Undo is more reliable: you can undo sorting even after a sudden power outage or if some files were in use.\n• Windows: a file or folder with a reserved system name, such as aux.jpg, no longer stops scanning or sorting.\n• Windows: notifications now also appear when the app's folder name contains the ’ character, as in O’Brien."
     }
   },
   "mac": {
-    "version": "1.0.7",
-    "date": "2026-12-22",
-    "file": "PaliyTech-Photo-Sorter-1.0.7-mac-x86_64.dmg",
+    "version": "1.0.8",
+    "date": "2026-12-25",
+    "file": "PaliyTech-Photo-Sorter-1.0.8-mac-x86_64.dmg",
     "size_mb": 40,
-    "bytes": 41125501,
-    "sha256": "2f451947d5bb3676afbda96b4096e1a902db17e174f460da136c0bc358462268",
+    "bytes": 41137551,
+    "sha256": "5f91e86f3c8570785ad1c28a0c2e0a888498492de65fd153c9a6e87d96c2d0f2",
     "unpacked_mb": 96,
     "min_macos": "12.0",
     "notes": {
-      "ru": "Новый значок программы.\n• На панели задач Windows и в Dock на Mac — тот же робот, но чёткий и яркий. Раньше он был мутным.\n• В окнах программы робот прежний, в уведомлениях Windows — тоже.\n• Windows: значок в заголовке окна тоже стал чётче.\n• Mac: робот теперь стоит на светлой плитке, как принято у программ macOS.",
-      "uk": "Новий значок програми.\n• На панелі завдань Windows і в Dock на Mac — той самий робот, але чіткий і яскравий. Раніше він був розмитим.\n• У вікнах програми робот такий самий, як був, у сповіщеннях Windows — теж.\n• Windows: значок у заголовку вікна теж став чіткішим.\n• Mac: робот тепер стоїть на світлій плитці, як заведено у програм macOS.",
-      "en": "A new app icon.\n• The robot on the Windows taskbar and in the Mac Dock is now sharp and bright. It used to look blurry.\n• The robot in the app's windows and in Windows notifications is unchanged.\n• Windows: the icon in the window title bar is sharper too.\n• Mac: the robot now sits on a light tile, as macOS app icons usually do."
+      "ru": "Уведомление о конце работы больше не мешает.\n• Оно приходит, только когда окно программы свёрнуто или вы работаете в другой программе. Раньше оно появлялось всегда и закрывало угол окна.\n• Двойной щелчок по списку больше не запустит программу, которая притворяется фото.\n• Отмена надёжнее: сортировку можно вернуть и после внезапного отключения света, и если часть файлов была занята.\n• Windows: файл или папка со служебным именем вроде aux.jpg больше не останавливает поиск фото и сортировку.\n• Windows: уведомления теперь приходят и тогда, когда в имени папки программы есть знак ’, например O’Brien.",
+      "uk": "Сповіщення про завершення роботи більше не заважає.\n• Воно надходить, лише коли вікно програми згорнуто або ви працюєте в іншій програмі. Раніше воно з’являлося завжди й закривало кут вікна.\n• Подвійне клацання у списку більше не запустить програму, яка вдає із себе фото.\n• Скасування надійніше: сортування можна скасувати навіть після раптового вимкнення світла або якщо деякі файли були зайняті.\n• Windows: файл або папка зі службовим іменем на кшталт aux.jpg більше не зупиняє пошук фото та сортування.\n• Windows: сповіщення тепер надходять і тоді, коли в назві папки програми є знак ’, наприклад O’Brien.",
+      "en": "The “task finished” notification no longer gets in your way.\n• It appears only when the app window is minimized or you're working in another app. It used to appear every time and cover a corner of the window.\n• Double-clicking a file in a list can no longer run a program disguised as a photo.\n• Undo is more reliable: you can undo sorting even after a sudden power outage or if some files were in use.\n• Windows: a file or folder with a reserved system name, such as aux.jpg, no longer stops scanning or sorting.\n• Windows: notifications now also appear when the app's folder name contains the ’ character, as in O’Brien."
     }
   }
 }
