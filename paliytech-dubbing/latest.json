@@ -23,23 +23,23 @@
     "unpacked_mb": 4187
   },
   "mac": {
-    "version": "1.0.21",
-    "date": "2026-12-25",
-    "file": "PaliyTech-Dubbing-1.0.21-mac-x86_64.dmg",
+    "version": "1.0.22",
+    "date": "2026-12-26",
+    "file": "PaliyTech-Dubbing-1.0.22-mac-x86_64.dmg",
     "size_mb": 1546,
     "notes": {
-      "ru": "• Ссылка, набранная с клавиатуры, больше не теряет точки и знак вопроса.\n• Имя готового файла с точкой сохраняется целиком (например, «Урок 1. Введение»).\n• Если в адресе сайта опечатка, программа так и скажет, а не посоветует проверять интернет.",
-      "uk": "• Посилання, набране з клавіатури, більше не втрачає крапки та знак питання.\n• Ім’я готового файлу з крапкою зберігається повністю (наприклад, «Урок 1. Вступ»).\n• Якщо в адресі сайту помилка, програма так і скаже, а не порадить перевіряти інтернет.",
-      "en": "• A link typed on the keyboard no longer loses its dots and question mark.\n• A finished file name with a dot in it is now kept in full (for example, “Lesson 1. Intro”).\n• If the site address in a link has a typo, the program says so instead of telling you to check your internet.",
-      "de": "• Ein über die Tastatur eingetippter Link verliert keine Punkte und kein Fragezeichen mehr.\n• Der Name der fertigen Datei bleibt auch mit einem Punkt vollständig erhalten (zum Beispiel „Lektion 1. Einführung“).\n• Bei einem Tippfehler in der Adresse der Website sagt das Programm das auch, statt zur Prüfung der Internetverbindung zu raten.",
-      "fr": "• Un lien saisi au clavier ne perd plus ses points ni son point d’interrogation.\n• Le nom du fichier terminé est conservé en entier même s’il contient un point (par exemple « Leçon 1. Introduction »).\n• Si l’adresse du site contient une faute de frappe, le programme le dit au lieu de vous conseiller de vérifier Internet.",
-      "es": "• Un enlace escrito con el teclado ya no pierde los puntos ni el signo de interrogación.\n• El nombre del archivo terminado se conserva entero aunque tenga un punto (por ejemplo, «Lección 1. Introducción»).\n• Si la dirección del sitio tiene una errata, el programa lo dice en lugar de aconsejarte revisar Internet.",
-      "it": "• Un link digitato dalla tastiera non perde più i punti e il punto interrogativo.\n• Il nome del file pronto resta intero anche se contiene un punto (per esempio «Lezione 1. Introduzione»).\n• Se nell’indirizzo del sito c’è un errore di battitura, il programma lo dice invece di consigliarti di controllare Internet.",
-      "pt": "• Um link digitado no teclado não perde mais os pontos nem o ponto de interrogação.\n• O nome do arquivo pronto é mantido inteiro mesmo quando tem um ponto (por exemplo, “Aula 1. Introdução”).\n• Se o endereço do site tiver um erro de digitação, o programa avisa isso em vez de sugerir verificar a internet.",
-      "pl": "• Link wpisany z klawiatury nie traci już kropek ani znaku zapytania.\n• Nazwa gotowego pliku z kropką zostaje zachowana w całości (na przykład „Lekcja 1. Wstęp”).\n• Jeśli w adresie strony jest literówka, program to powie, zamiast radzić sprawdzenie internetu."
+      "ru": "• Мужской голос для испанского, французского, итальянского и португальского снова говорит без пропусков.\n• Если голос Microsoft перестанет работать, программа сама возьмёт другой: новую версию ставить не придётся.\n• В очереди набранное вами имя файла заменяет подставленное, а имя с точкой видно целиком.",
+      "uk": "• Чоловічий голос для іспанської, французької, італійської та португальської знову говорить без пропусків.\n• Якщо голос Microsoft перестане працювати, програма сама візьме інший: нову версію ставити не доведеться.\n• У черзі набране вами ім’я файлу замінює підставлене, а ім’я з крапкою видно повністю.",
+      "en": "• The male voice for Spanish, French, Italian and Portuguese speaks without gaps again.\n• If a Microsoft voice stops working, the program switches to another one by itself, with no new version to install.\n• In the queue, the file name you type replaces the suggested one, and a name with a dot is shown in full.",
+      "de": "• Die Männerstimme für Spanisch, Französisch, Italienisch und Portugiesisch spricht wieder ohne Aussetzer.\n• Wenn eine Microsoft-Stimme ausfällt, nimmt das Programm von selbst eine andere, ganz ohne neue Version.\n• In der Warteschlange ersetzt der eingetippte Dateiname den vorgeschlagenen, und ein Name mit Punkt wird vollständig angezeigt.",
+      "fr": "• La voix masculine pour l’espagnol, le français, l’italien et le portugais parle de nouveau sans coupures.\n• Si une voix Microsoft cesse de fonctionner, le programme en prend une autre tout seul, sans nouvelle version à installer.\n• Dans la file d’attente, le nom de fichier saisi remplace le nom proposé, et un nom avec un point s’affiche en entier.",
+      "es": "• La voz masculina para español, francés, italiano y portugués vuelve a hablar sin cortes.\n• Si una voz de Microsoft deja de funcionar, el programa usa otra por sí solo, sin instalar una versión nueva.\n• En la cola, el nombre de archivo que escribes sustituye al propuesto, y un nombre con punto se ve entero.",
+      "it": "• La voce maschile per spagnolo, francese, italiano e portoghese parla di nuovo senza interruzioni.\n• Se una voce Microsoft smette di funzionare, il programma ne usa un’altra da solo, senza installare una nuova versione.\n• Nella coda, il nome del file che scrivi sostituisce quello proposto, e un nome con un punto si vede per intero.",
+      "pt": "• A voz masculina para espanhol, francês, italiano e português volta a falar sem falhas.\n• Se uma voz da Microsoft parar de funcionar, o programa usa outra sozinho, sem instalar uma nova versão.\n• Na fila, o nome de arquivo que você digita substitui o sugerido, e um nome com ponto aparece inteiro.",
+      "pl": "• Męski głos dla hiszpańskiego, francuskiego, włoskiego i portugalskiego znów mówi bez przerw.\n• Gdy głos Microsoft przestanie działać, program sam wybierze inny, bez instalowania nowej wersji.\n• W kolejce wpisana nazwa pliku zastępuje proponowaną, a nazwa z kropką jest widoczna w całości."
     },
-    "sha256": "a0d752f78c4e565d9cadf11c80af7187850412d6856099d6706d9a04977d4b47",
-    "bytes": 1621012867,
+    "sha256": "30bb4a3a61371845df145337ebe3a554fe7bf0a870cb9eff3b0b8db046d610fc",
+    "bytes": 1620996723,
     "unpacked_mb": 2797
   }
 }
