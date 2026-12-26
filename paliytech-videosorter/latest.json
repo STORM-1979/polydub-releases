@@ -22,25 +22,25 @@
   }
  },
  "mac": {
-  "version": "1.0.6",
-  "file": "PaliyTech-Video-Sorter-1.0.6-mac-x86_64.dmg",
-  "bytes": 44240291,
-  "sha256": "5920db763e2513690e5253b0bc478a90673a13783e9ecaff1946e1d1cb853520",
+  "version": "1.0.7",
+  "file": "PaliyTech-Video-Sorter-1.0.7-mac-x86_64.dmg",
+  "bytes": 46211262,
+  "sha256": "8ed320c90092b78875fe72833e55bd54ca9c80b6dbfe0641eefc19b1695db971",
   "unpacked_mb": 89,
-  "size_mb": 42,
+  "size_mb": 44,
   "min_macos": "12.0",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "notes": {
-   "en": "If a file or folder can’t be opened, the program shows what was left out of the plan. The program has a new icon: a red robot.",
-   "uk": "Якщо файл або папку не вдалося відкрити, програма покаже, що саме не потрапило до плану. У програми новий значок: червоний робот.",
-   "de": "Lässt sich eine Datei oder ein Ordner nicht öffnen, zeigt das Programm, was im Plan fehlt. Das Programm hat ein neues Symbol: einen roten Roboter.",
-   "fr": "Si un fichier ou un dossier ne peut pas être ouvert, le programme indique ce qui a été exclu du plan. Le programme a une nouvelle icône : un robot rouge.",
-   "es": "Si no se puede abrir un archivo o una carpeta, el programa muestra qué quedó fuera del plan. El programa tiene un icono nuevo: un robot rojo.",
-   "it": "Se non è possibile aprire un file o una cartella, il programma mostra che cosa è stato escluso dal piano. Il programma ha una nuova icona: un robot rosso.",
-   "pt": "Se não for possível abrir um arquivo ou uma pasta, o programa mostra o que ficou fora do plano. O programa tem um novo ícone: um robô vermelho.",
-   "pl": "Jeśli nie można otworzyć pliku lub folderu, program pokaże, co pominięto w planie. Program ma nową ikonę: czerwonego robota.",
-   "ru": "Если файл или папку не удалось открыть, программа покажет, что именно не попало в план. У программы новый значок: красный робот."
+   "en": "The program opens again after you drag it from the disk image to the Applications folder. If a file or folder can’t be opened, the program shows what was left out of the plan. The program has a new icon: a red robot.",
+   "uk": "Програма знову відкривається після перетягування з образу диска до папки «Програми». Якщо файл або папку не вдалося відкрити, програма покаже, що саме не потрапило до плану. У програми новий значок: червоний робот.",
+   "de": "Das Programm lässt sich wieder öffnen, nachdem Sie es aus dem Disk-Image in den Ordner „Programme“ gezogen haben. Lässt sich eine Datei oder ein Ordner nicht öffnen, zeigt das Programm, was im Plan fehlt. Das Programm hat ein neues Symbol: einen roten Roboter.",
+   "fr": "Le programme s’ouvre de nouveau après avoir été glissé de l’image disque vers le dossier « Applications ». Si un fichier ou un dossier ne peut pas être ouvert, le programme indique ce qui a été exclu du plan. Le programme a une nouvelle icône : un robot rouge.",
+   "es": "El programa vuelve a abrirse después de arrastrarlo desde la imagen de disco a la carpeta «Aplicaciones». Si no se puede abrir un archivo o una carpeta, el programa muestra qué quedó fuera del plan. El programa tiene un icono nuevo: un robot rojo.",
+   "it": "Il programma si apre di nuovo dopo averlo trascinato dall’immagine disco alla cartella «Applicazioni». Se non è possibile aprire un file o una cartella, il programma mostra che cosa è stato escluso dal piano. Il programma ha una nuova icona: un robot rosso.",
+   "pt": "O programa volta a abrir depois que você o arrasta da imagem de disco para a pasta “Aplicativos”. Se não for possível abrir um arquivo ou uma pasta, o programa mostra o que ficou fora do plano. O programa tem um novo ícone: um robô vermelho.",
+   "pl": "Program znów się otwiera po przeciągnięciu go z obrazu dysku do folderu „Programy”. Jeśli nie można otworzyć pliku lub folderu, program pokaże, co pominięto w planie. Program ma nową ikonę: czerwonego robota.",
+   "ru": "Программа снова открывается после перетаскивания из образа в папку «Программы». Если файл или папку не удалось открыть, программа покажет, что именно не попало в план. У программы новый значок: красный робот."
   }
  },
- "signature": "IbXY1vESKDuNtjzYuzHHoZgTopC0E2m2Zxbz5CznCDIijzl20cK653lUpDyf8bRxugQNDOhf7oJobfMOclKLDA=="
+ "signature": "xyGNwgone435nRw8hVjC0MCgkjRV0LWBzYn0ZgzooT8iTelECsfr55wdXSwnDpibxHpmKrH6R7jN2crvYqjfDg=="
 }
